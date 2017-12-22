@@ -21,8 +21,15 @@ There are two basic types of loop commands in Version 0.  The sample command whi
 
 The options for the sample type command are:
 * sample() - identifies a sample that should be played.  The samples are loaded using Sample Packs which will be discussed  later in this document.
-* beats - identifies how much time to wait in beats until replaying the sample in the loop.
-* 
+* beats() - identifies how much time to wait in beats until replaying the sample in the loop.  You can play a single beat for each note with the beats(1) command to play a note or note from a note set every beat.  If it was 4/4 time the command beats(1) would represent a quarter note, beats(2) would be a half note, beats(0.5) would be an eighth note, etc.  Multibeat patterns can also be played using a set.  For example, /loop sample(bd_haus) beats([1,0.5,0.5] would play the bass drum, wait a quarter note, play it again, wait an eighth note, play it again, wait an eighth note, and the start the sequence over again of playing 1/4, 1/8, 1/8. 
+* vol() - change in relative volume of the sample playing.
+* pitch() - changes the pitch of the sample playing up or down in semitones (i.e. musical notes).
+* rate() - changes the pitch of the sample being played by a percentage.  For example, rate(-10) would play the sample 10% slower.  You can also use simple ratios, such as (110/95) to for example to change a sample that was recorded at 95 bpm to match another sample that was recorded at 110 bpms.
 
-* inst() - name of an instrument to play.  An instrument is a series of samples that have been stored and allows the Musician to play the notes from C0 to C9 of the instrument the samples are for.  An instrument would be a Piano.
-* notes() - goes along with inst.  Identifies which notes to play on the instrument.  
+### Instrument Commands
+* inst() - identifies the instrument to play.  The instruments are loaded using Instrument Packs which is also discussed later.
+* notes() - is paired with instrument and identifies which note to play.  The notes are identified by the note and the octave.  notes(e3) means to play the e note on the 3rd octave.  For reference, middle C will be C4 being the 4th C on a 88 note piano.  You can play a single note during a loop like notes(g4).  You can play a set of notes with the command notes([g4,a4,c5,a4]) before the loop repeats.  Notes will normally play in a ring during the loop meaning it will play the first note, then the second note, then the third note etc.
+* random - is an option associated with notes.  If you identify random it does not play the notes in the sequential ring pattern, but, plays one of the notes from the set randomly every time through the loop.
+* beats() - identifies how much time to wait in beats until replaying the sample in the loop.  You can play a single beat for each note with the beats(1) command to play a note or note from a note set every beat.  If it was 4/4 time the command beats(1) would represent a quarter note, beats(2) would be a half note, beats(0.5) would be an eighth note, etc.  Multibeat patterns can also be played using a set.  For example, /loop4 inst(piano) notes([e4,g4,a4]) beats([1,0.5,0.5}) would play note e4, wait 1/4 beat, play note g4, wait 1/8 beat, play a4, wait 1/8 beat and then repeat the loop.  In this way, rudimentary melodies or bass patterns can be coded using Algoraver.
+* scale() - plays all the notes in a given scale instead of having to enter them using a note set as shown earlier.  For example, scale(c4, major) would play all 8 notes of the major C scale starting at C4.  scale(eb3, minor_pentatonic) would play the five notes in the eb3 minor pentatonic scale. They could be played in a ring (sequentially) or randomly.  There are dozens of scales available.
+* chord() - plays an entire chord on the instrument.  For example, /loop6 chord(c4, chd9) beats(2) would play a C9 chord every half note.
