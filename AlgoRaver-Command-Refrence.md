@@ -38,3 +38,24 @@ The options for the sample type command are:
 * vol() - change in relative volume of the sample playing.
 * sync() - syncs this loop with another loop.  Which means that the current loop would not start until the loop it was synced with was at the top or beginning of playing it's loop.  This means that they would be in sync initially.  /loop3 inst(piano) notes([e4,g4,a4]) beats(1) sync(loop0) would mean this loop3 would not start until loop0 was beginning its playing of it's loop.
 
+## Examples of Common Commands
+
+**/loop0 sample(loop_amen) beats(6) **  - plays the famous amen drum break that was basically the birth of hip hop waits 6 beats before playing it again.  
+
+**/loop0 sample(BassFunkyC3_8_100) beats(8) vol(-10)** - plays a funky bass loop waiting eight beats before playing it again.  Adjust the volume of the loop from it's default (i.e. what it was recorded at) down by 10 decibals.
+
+**/loop0 sample(BassFunkyC3_8_100) beats(8) pitch(12)** - plays the funky bass loop waiting eight beets before repeating it.  It plays it a full octave higher (i.e. C4) than it would recorded at.  Pitch(12) means move the pitch of the sample 12 semitones (notes) higher which is an octave.  Remember that using pitch higher like this will also cause the sample to play for a shorter time period as it works like fast forward on a tape recorder.
+
+**/loop0 sample(loop_amen) beats(8) rate(1.2)** - plays the loop amen break again, but, adjust the rate it is played back at by 120% making it playback faster.  This means the sample will be a higher pitch and shorter in length than the original.  This is 20% faster than the original and has nothing to do with being a certain number of notes higher and lower as it is a percentage and not a semitone. 
+
+**/loop1 sample(Drums_Soulness_32_100) beats(32) rate(80/100)** - this plays a drum loop and slows it down by a ratio.  This would typically be done because this loop was recorded at 100 beats per minute.  For naming convention sake many of the samples in the sample packs end with two numbers like this one.  The 32 says how many beats long the sample is and the 100 identifies that it was originally recorded at 100 bpm.  So the rate(80/100) command would be used if you were mixing a song and the songs beats per minute was 80 and you wanted to use this drum pattern/loop with was recorded at 100 bpm, so, you play it a rate of 80/100 or .8.  This would slow the drum loop to the tempo of the song.  This is often referred to as beat matching.
+
+**/loop0 sample(BassFunkyC3_8_100) beats(8) vol(-10) pitch(12)** - more than one option can be identified for a loop.
+
+**/loop0 sample(loop_amen) beats(8) sample(loop_safari) beats(12)** - you can stack samples and beats in a given loop.  This would play the loop_amen break wait 4 beats and then start the loop_safari drum loop wait 12 beats and then repeat the loop.  It does not wait for the first loop to finish before starting the second loop, so, if the loop_amen break was 12 beats long that means that the loop_safari loop would start before the loop_amen break finished.  You can do some very cool beats this way, but, you can also end up with a real mess.
+
+**/loop0 beats(1) sample(bd_haus) beats(2) sample(drum_cymbal_closed)**  - samples don't have to come before the beats command.  For example, this basically does a 1 beat rest, plays a bass drum, waits 2 beats and then plays a closed hihat and then repeats the loop.
+
+
+
+
