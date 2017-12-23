@@ -37,6 +37,7 @@ The options for the sample type command are:
 * chord() - plays an entire chord on the instrument.  For example, /loop6 chord(c4, chd9) beats(2) would play a C9 chord every half note.
 * vol() - change in relative volume of the sample playing.
 * sync() - syncs this loop with another loop.  Which means that the current loop would not start until the loop it was synced with was at the top or beginning of playing it's loop.  This means that they would be in sync initially.  /loop3 inst(piano) notes([e4,g4,a4]) beats(1) sync(loop0) would mean this loop3 would not start until loop0 was beginning its playing of it's loop.
+* stop - stops the given loop after it completes playig.
 
 ## Examples of Common Commands
 
@@ -69,6 +70,10 @@ The options for the sample type command are:
 **/loop0 inst(piano) scale(e3, minor_pentatonic) beats(1)** - you can identify a scale instead of individually defining notes for a set.  What scale does is behind the scenes built a notes set.  The minor pentatonic scale is the base note, go up 3 steps, go up 2 steps, go up 2 steps, go up 3 steps.  The first entry identifies the base note.  So, scale(e3, minor_pentatonic) would mean that it would build the notes set by first using the e3 as the first entry, go up 3 steps and use g3 as the second entry, go up 2 steps and use a3 as the third entry, go up 2 steps and use b3 as the fourth entry, go up 3 notes and use d4 as the fifth entry.  So the resulting notes set would be [e3,g3,a3,b3,d4].  Scales by default play sequentially, but, you can also use the random option on scales, just like regular notes sets.
 
 **/loop0 inst(piano) scale(e3, minor_pentatonic) octaves(2) beats(1)** - works the same way as the above example, except it repeats the process for two more octaves.  So, the resulting notes set generated would be [e3,g3,a3,b3,d4,e4,g4,a4,b4,d5,e5,g5,a5,b5,d6].  Again, a notes set extended by octaves can be played sequentially or randomly.
+
+**/loop0 inst(piano) chord(c3, chdmajor7) beats(1)** - in addition to playing single notes, you can ask algoraver to play chords (multiple notes).  This means it basically constructs a notes set behind the scenes, but, rather than playing the notes individually it plays them all at the same time.  This example, would play a C major seventh chord (awfully pretty chord) which is notes c3, e3, g3, b3, e4.  The chord structure can be played also as a scale.  So, for example scale(c3, chdmajor7) would play this same notes set, but, it would play the notes individually (sequentially or random).
+
+**/loop0 stop** - stops the loop0 from playing after it completes it's loop.
 
 
 
