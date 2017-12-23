@@ -28,7 +28,7 @@ The options for the sample type command are:
 
 * **pitch()** - changes the pitch of the sample playing up or down in semitones (i.e. musical notes).
 
-* **rate()** - changes the pitch of the sample being played by a percentage.  For example, rate(-10) would play the sample 10% slower.  You can also use simple ratios, such as (110/95) to for example to change a sample that was recorded at 95 bpm to match another sample that was recorded at 110 bpm.
+* **rate()** - changes the pitch of the sample being played by a percentage.  For example, rate(0.9) would play the sample 10% slower.  You can also use simple ratios, such as (110/95) for example to change a sample that was recorded at 95 bpm to match another sample that was recorded at 110 bpm.
 
 * **sync()** - syncs this loop with another loop.  Which means that the current loop would not start until the loop it was synced with was at the top or beginning of playing it's loop.  This means that they would be in sync initially.  /loop4 sample(bd_haus) beats(1) sync(loop0) would mean this loop4 would not start until loop0 was beginning its playing of it's loop.
 
