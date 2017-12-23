@@ -1,1 +1,5 @@
-Welcome to the Sansar wiki!
+Welcome to the gotMojo AlgoRaver wiki.  The major sections of this Wiki are:
+* AlgoRaver Command Reference
+* Available Sample Packs and Samples
+* Available Instruments
+* Resources and Links
