@@ -56,6 +56,22 @@ The options for the sample type command are:
 
 **/loop0 beats(1) sample(bd_haus) beats(2) sample(drum_cymbal_closed)**  - samples don't have to come before the beats command.  For example, this basically does a 1 beat rest, plays a bass drum, waits 2 beats and then plays a closed hihat and then repeats the loop.
 
+**/loop0 inst(piano) notes(e3) beats(1)** - plays the e3 note on the piano instrument every beat.
+
+**/loop0 inst(piano) notes([e3,g3,a3,g3]) beats(1)** - plays the set of notes (uses the square brackets to represent a set).  It plays e3, waits 1 beat, plays g3, waits 1 beat, plays a3, waits a beat, plays g3, waits a beat and then repeats the loop.  
+
+**/loop0 inst(piano) notes(e3) beats([1,0.5,2])** - beats can use sets too.  This plays the e3 note, waits 1 beat, plays the e3 note, waits 1/2 a beat, plays e3, waits 2 beats and then repeats.
+
+**/loop0 inst(piano) notes([e3,g3,a3,g3]) beats([1,0.5,.025,0.25])** - sets can be used for both notes and beats on a given loop.  Be aware the notes and beats are independent.  So, if you are playing a standard melody or repeating pattern this way there should be the same number of entries in the notes and beats sets.  
+
+**/loop0 inst(piano) notes([e3,g3,a3,g3]) random beats(1)** - the keyword random is associated with notes and instructs the algoraver to play the notes in the set, but, play them randomly and not in order.  Version 0 does note have an equivalent function for beats.  The beats sets currently play only in a ring(i.e. sequentially).
+
+**/loop0 inst(piano) scale(e3, minor_pentatonic) beats(1)** - you can identify a scale instead of individually defining notes for a set.  What scale does is behind the scenes built a notes set.  The minor pentatonic scale is the base note, go up 3 steps, go up 2 steps, go up 2 steps, go up 3 steps.  The first entry identifies the base note.  So, scale(e3, minor_pentatonic) would mean that it would build the notes set by first using the e3 as the first entry, go up 3 steps and use g3 as the second entry, go up 2 steps and use a3 as the third entry, go up 2 steps and use b3 as the fourth entry, go up 3 notes and use d4 as the fifth entry.  So the resulting notes set would be [e3,g3,a3,b3,d4].  Scales by default play sequentially, but, you can also use the random option on scales, just like regular notes sets.
+
+**/loop0 inst(piano) scale(e3, minor_pentatonic) octaves(2) beats(1)** - works the same way as the above example, except it repeats the process for two more octaves.  So, the resulting notes set generated would be [e3,g3,a3,b3,d4,e4,g4,a4,b4,d5,e5,g5,a5,b5,d6].  Again, a notes set extended by octaves can be played sequentially or randomly.
+
+
+
 
 
 
