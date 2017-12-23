@@ -7,7 +7,7 @@ Provide a Script within Sansar for EDM Musicians and DJs to Interactively Create
 ## Song Level Commands
 
 These commands effect the entire song being played.  The commands are: 
-*** bpm() **- beats per minute to set the tempo of the song.  (i.e. bpm(60) would set a beat to play every second)
+* ** bpm()**- beats per minute to set the tempo of the song.  (i.e. bpm(60) would set a beat to play every second)
 * **stopall** - stops all the loops playing.  It stops the loops after they complete the given loop they are playing.
 
 ## Loop Commands
