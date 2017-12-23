@@ -57,7 +57,7 @@ The options for the sample type command are:
 
 ## Examples of Common Commands
 
-**/loop0 sample(loop_amen) beats(6) **  - plays the famous amen drum break that was basically the birth of hip hop waits 6 beats before playing it again.  
+**/loop0 sample(loop_amen) beats(6)**  - plays the famous amen drum break that was basically the birth of hip hop waits 6 beats before playing it again.  
 
 **/loop0 sample(BassFunkyC3_8_100) beats(8) vol(-10)** - plays a funky bass loop waiting eight beats before playing it again.  Adjust the volume of the loop from it's default (i.e. what it was recorded at) down by 10 decibals.
 
