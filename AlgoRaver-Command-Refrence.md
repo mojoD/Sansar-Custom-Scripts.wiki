@@ -7,8 +7,8 @@ Provide a Script within Sansar for EDM Musicians and DJs to Interactively Create
 ## Song Level Commands
 
 These commands effect the entire song being played.  The commands are: 
-* bpm() - beats per minute to set the tempo of the song.  (i.e. bpm(60) would set a beat to play every second)
-* stopall - stops all the loops playing.  It stops the loops after they complete the given loop they are playing.
+*** bpm() **- beats per minute to set the tempo of the song.  (i.e. bpm(60) would set a beat to play every second)
+* **stopall** - stops all the loops playing.  It stops the loops after they complete the given loop they are playing.
 
 ## Loop Commands
 
@@ -20,7 +20,7 @@ There are two basic types of loop commands in Version 0.  The sample command whi
 ### Sample Commands
 
 The options for the sample type command are:
-* sample() - identifies a sample that should be played.  The samples are loaded using Sample Packs which will be discussed  later in this document.
+* **sample()** - identifies a sample that should be played.  The samples are loaded using Sample Packs which will be discussed  later in this document.
 * beats() - identifies how much time to wait in beats until replaying the sample in the loop.  You can play a single beat for each note with the beats(1) command to play a note or note from a note set every beat.  If it was 4/4 time the command beats(1) would represent a quarter note, beats(2) would be a half note, beats(0.5) would be an eighth note, etc.  Multibeat patterns can also be played using a set.  For example, /loop sample(bd_haus) beats([1,0.5,0.5] would play the bass drum, wait a quarter note, play it again, wait an eighth note, play it again, wait an eighth note, and the start the sequence over again of playing 1/4, 1/8, 1/8. 
 * vol() - change in relative volume of the sample playing.
 * pitch() - changes the pitch of the sample playing up or down in semitones (i.e. musical notes).
