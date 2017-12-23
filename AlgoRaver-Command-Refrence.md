@@ -61,7 +61,7 @@ The options for the sample type command are:
 
 **/loop0 sample(BassFunkyC3_8_100) beats(8) vol(-10)** - plays a funky bass loop waiting eight beats before playing it again.  Adjust the volume of the loop from it's default (i.e. what it was recorded at) down by 10 decibals.
 
-**/loop0 sample(BassFunkyC3_8_100) beats(8) pitch(12)** - plays the funky bass loop waiting eight beets before repeating it.  It plays it a full octave higher (i.e. C4) than it would recorded at.  Pitch(12) means move the pitch of the sample 12 semitones (notes) higher which is an octave.  Remember that using pitch higher like this will also cause the sample to play for a shorter time period as it works like fast forward on a tape recorder.
+**/loop0 sample(BassFunkyC3_8_100) beats(8) pitch(12)** - plays the funky bass loop waiting eight beats before repeating it.  It plays it a full octave higher (i.e. C4) than it would recorded at.  Pitch(12) means move the pitch of the sample 12 semitones (notes) higher which is an octave.  Remember that using pitch higher like this will also cause the sample to play for a shorter time period as it works like fast forward on a tape recorder.
 
 **/loop0 sample(loop_amen) beats(8) rate(1.2)** - plays the loop amen break again, but, adjust the rate it is played back at by 120% making it playback faster.  This means the sample will be a higher pitch and shorter in length than the original.  This is 20% faster than the original and has nothing to do with being a certain number of notes higher and lower as it is a percentage and not a semitone. 
 
