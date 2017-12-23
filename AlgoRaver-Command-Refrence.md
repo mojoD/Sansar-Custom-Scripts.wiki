@@ -37,3 +37,4 @@ The options for the sample type command are:
 * chord() - plays an entire chord on the instrument.  For example, /loop6 chord(c4, chd9) beats(2) would play a C9 chord every half note.
 * vol() - change in relative volume of the sample playing.
 * sync() - syncs this loop with another loop.  Which means that the current loop would not start until the loop it was synced with was at the top or beginning of playing it's loop.  This means that they would be in sync initially.  /loop3 inst(piano) notes([e4,g4,a4]) beats(1) sync(loop0) would mean this loop3 would not start until loop0 was beginning its playing of it's loop.
+
