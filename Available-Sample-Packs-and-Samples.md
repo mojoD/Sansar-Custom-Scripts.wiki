@@ -13,5 +13,5 @@ In Sansar, you can only make the samples available to the AlgoRaver by configuri
 * perc_woodblock01_4_125
 * ESW_124_Gentlemen_FX_Riser
 
-
+![](https://github.com/mojoD/Sansar/blob/master/images/AmbientSamplePack3.png)
 
