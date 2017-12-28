@@ -1,5 +1,3 @@
-# Scales and Chords
-
 major = {2, 2, 1, 2, 2, 2, 1};
 dorian = {1, 2, 2, 1, 2, 2, 2}; 
 phrygian = {2, 1, 2, 2, 1, 2, 2}; 
