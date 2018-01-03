@@ -1,5 +1,5 @@
 Welcome to the gotMojo AlgoRaver wiki.  The major sections of this Wiki are:
-* AlgoRaver Command Reference
+* [AlgoRaver Command Reference](https://github.com/mojoD/Sansar/wiki/AlgoRaver-Command-Refrence)
 * Available Sample Packs and Samples
 * Available Instruments
 * Scales and Chords
