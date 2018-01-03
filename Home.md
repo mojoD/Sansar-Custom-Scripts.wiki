@@ -4,4 +4,4 @@ Welcome to the gotMojo AlgoRaver wiki.  The major sections of this Wiki are:
 * [Available Instruments](https://github.com/mojoD/Sansar/wiki/Available-Instruments)
 * [Scales and Chords](https://github.com/mojoD/Sansar/wiki/Scales-and-Chords)
 * [Resources and Links](https://github.com/mojoD/Sansar/wiki/AlgoRaver-Resources)
-* Next Release Planned Features
+* [Next Release Planned Features](https://github.com/mojoD/Sansar/wiki/Version-1---Planned-Features)
