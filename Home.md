@@ -4,7 +4,7 @@ Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers
   * [AlgoRaver Command Reference](https://github.com/mojoD/Sansar/wiki/AlgoRaver-Command-Refrence)
 * Stand Alone Musical Instruments
   * [Setting up Stand Alone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Setting-up-Stand-Alone-Musical-Instruments-in-Sansar)
-  * [Playing StandAlone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Playing-StandAlone-Musical-Instruments-in-Sansar1)
+  * [Playing StandAlone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Playing-StandAlone-Musical-Instruments-in-Sansar)
 * Resources and Links for Both AlgoRaver & Musical Instruments
   * [Available Sample Packs and Samples](https://github.com/mojoD/Sansar/wiki/Available-Sample-Packs-and-Samples)
   * [Available Instruments](https://github.com/mojoD/Sansar/wiki/Available-Instruments)
