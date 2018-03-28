@@ -9,5 +9,5 @@ Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers
   * [Available Sample Packs and Samples](https://github.com/mojoD/Sansar/wiki/Available-Sample-Packs-and-Samples)
   * [Available Instruments](https://github.com/mojoD/Sansar/wiki/Available-Instruments)
   * [Scales and Chords](https://github.com/mojoD/Sansar/wiki/Scales-and-Chords)
-  * [Resources and Links](https://github.com/mojoD/Sansar/wiki/AlgoRaver-Resources)
+  * [Videos and Tutorials](https://github.com/mojoD/Sansar/wiki/AlgoRaver-Resources)
 * [Next Release Planned Features](https://github.com/mojoD/Sansar/wiki/Version-1---Planned-Features)
