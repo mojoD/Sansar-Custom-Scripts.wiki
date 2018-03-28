@@ -99,7 +99,7 @@ In Sansar, you can only make the samples available to the AlgoRaver by configuri
 ![](https://github.com/mojoD/Sansar/blob/master/images/FingerBassSamplePack35.png)
 
 ### Simmons Synth Drum Sample Pack 36
-![](https://github.com/mojoD/Sansar/blob/master/images/FingerBassSamplePack35.png)
+![](https://github.com/mojoD/Sansar/blob/master/images/ElectronicDrumsSamplePack36.png)
 
 ### Simmons Synth Drum Sample Pack 37
-![](https://github.com/mojoD/Sansar/blob/master/images/FingerBassSamplePack35.png)
+![](https://github.com/mojoD/Sansar/blob/master/images/ElectronicDrumsSamplePack37.png)
