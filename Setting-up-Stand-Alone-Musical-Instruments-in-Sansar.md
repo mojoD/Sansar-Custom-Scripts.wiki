@@ -56,9 +56,9 @@
 
 # Playing the Stand Alone Music Instrument
 
-## Save and build the experience.  To play the instrument just enter the area you placed the trigger volume, give it a few seconds to load the samples and then hit the number keys across the top of the PC key board (1 through 0) and the keypad numbers.  This will give you 20 keys to play.  Add a shift to those keys to get the next higher 20 notes of the instruments.  By default it is set to the chromatic scale meaning the black and white keys of the piano.  You can change this to map to various scales for making playing easier (i.e. never hit a wrong note).
+Save and build the experience.  To play the instrument just enter the area you placed the trigger volume, give it a few seconds to load the samples and then hit the number keys across the top of the PC key board (1 through 0) and the keypad numbers.  This will give you 20 keys to play.  Add a shift to those keys to get the next higher 20 notes of the instruments.  By default it is set to the chromatic scale meaning the black and white keys of the piano.  You can change this to map to various scales for making playing easier (i.e. never hit a wrong note).
 
-## To change the key for the notes to be played when hitting the numbers on your PC keyboard use the following command in the chat window:
+To change the key for the notes to be played when hitting the numbers on your PC keyboard use the following command in the chat window:
 
 ## 
 
