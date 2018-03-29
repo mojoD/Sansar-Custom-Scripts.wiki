@@ -60,6 +60,12 @@ Save and build the experience.  To play the instrument just enter the area you p
 
 To change the key for the notes to be played when hitting the numbers on your PC keyboard use the following command in the chat window:
 
-## 
+### /jam inst(piano) scale(c2, minor_pentatonic) octaves(4)
+
+The instruments that you put in the parenthesis next to inst (i.e. piano in the example) are documented [here](https://github.com/mojoD/Sansar/wiki/Available-Instruments).
+
+The scale option takes two arguments.  The first is the base note of the scale/chord you are selecting.  In this example it is c2 which means it selecting the second c on a piano keyboard as the starting note.  The second argument is the scale or chord.  In this example it is the minor_pentatonic scale (which is 5 notes instead of the 12 notes of the chromatic scale) per octave.  The last option is octaves.  This is now many octaves to assign notes to the PC keyboard.  In this example, this is 4.  That means that the PC keyboard will assign the 5 notes per octave starting at C2 for 20 (5 X 4) notes across the PC numbers on the top of the keyboard and the num pad key.  
+
+There are many prebuilt scales and chords that you can use as the second parameter in the scale option.  They are documented [here](https://github.com/mojoD/Sansar/wiki/Scales-and-Chords).
 
 
