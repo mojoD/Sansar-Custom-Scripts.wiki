@@ -1,4 +1,4 @@
-# Planning for Version 2 of AlgoRaver
+# Planning for Next Version of AlgoRaver
 
 ## AlgoRaver Commands
 * Random Range Function for rate and beats
@@ -16,7 +16,6 @@
 * Cello
 * Violin
 * More Synthesizers
-* Drum Kit
 
 ## Midi Packs
 * Classical Piano
@@ -33,7 +32,7 @@
 * Lounge Jazz Jam Along Pack
 
 ## New Features
-* Play Instrument via PC keyboard
+* Play Instrument via midi keyboard
 * DJ Option (load wave files and play them via script)
 
 ## FMOD Integration
