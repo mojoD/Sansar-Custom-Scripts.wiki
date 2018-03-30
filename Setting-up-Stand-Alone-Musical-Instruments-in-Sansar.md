@@ -38,7 +38,7 @@
 ![](https://github.com/mojoD/Sansar/blob/master/images/Create%20Trigger%20Volume.png)
 
 
-## Add Sample Pack Scripts
+## Add Sample Pack Scripts to Trigger Volume
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Add%20Sample%20Pack%20Script%20to%20object.png)
 
@@ -50,7 +50,7 @@
 ## The samples to add to the specific sample pack script are documented here:  [Sample Pack Contents](https://github.com/mojoD/Sansar/wiki/Available-Sample-Packs-and-Samples)
 
 
-## Add Stand Alone Instrument Script
+## Add Stand Alone Instrument Script to Trigger Volume
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Select%20Stand%20Alone%20Instrument%20Script.png)
 
