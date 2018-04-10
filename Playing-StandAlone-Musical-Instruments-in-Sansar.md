@@ -40,3 +40,11 @@ An example of full, properly configured jam command therefore would be:
 
 ### Volume and Pan Commands 
 
+**vol()** - change in relative volume in decibel of the sample playing.  For example, vol(1) would change the volume higher by 1 decibel.
+
+**pan** - change the relative direction of the instrument.  The values are from -10 to 10.  For example, pan(-10) would move the sound to the far left of the instrument.
+
+An example of the /jam command with volume and pan commands.
+
+**/jam inst(jazzorgan) scale(c3, major_pentatonic) octaves(3) vol(3) pan(-3)**
+
