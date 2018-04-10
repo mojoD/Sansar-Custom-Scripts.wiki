@@ -20,3 +20,10 @@ In many cases, the Stand Alone Instrument was intended to have more than one set
 
 The syntax for changing the instrument is **/jam inst(jazzorgan)** to change from the Rock Organ to the Percussive/Jazz Organ.  To change it back to the Rock Organ it is **/jam inst(b3)**.  The sample packs that are intended for the stand alone instrument are written to the chat window when you first enter the trigger volume.
 
+![](https://github.com/mojoD/Sansar/blob/master/images/chatmessage.png)
+
+### Changing PC Keyboard to Music Notes/Scales/Chords
+
+The Stand Alone Instruments are played using the PC Keyboard.  The top row of numbers 1 to 0, the keypad numbers 0 - 9, the Shift Key plus the top row numbers 1 to 0 and the Shift Key plus the keypad numbers 0 to 9.  This means that you can play up to 40 notes using the PC keyboard.  How the PC Keyboard is mapped to the notes is controlled by the **scale** and the **octave** options of the **/jam** command.  The **scale** option has two parts.  The first part is the base note.  This would be the note (i.e. c, d, eb, etc) and the octave (1, 2, 3, etc) of the base note.  For example, c3 would mean the third C note on the standard 88 key piano keyboard.  
+
+The second part of the scale option is the scale to use.  There are dozens of scales to use which our documented in this wiki.  When you first enter the trigger volume the scale is set to the "chromatic" scale which means every 12 notes of the octave.  If you change the scale you are selecting a subset of every note.  For example, the 
