@@ -6,8 +6,8 @@ Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers
   * [Video Tutorial on Setting Up Stand Alone Instruments](https://www.youtube.com/watch?v=jdK4JngSC0c&t=410s)
 
 * **Boombox**
-  * 
-  *
+  * [Setting Up and Playing the Boombox](https://github.com/mojoD/Sansar/wiki/Setting-up-and-Playing-the-Boombox)
+  * [Video on Boombox](https://www.youtube.com/watch?v=-o1OBzqq7Zs)
 
 * **AlgoRaver**
   * [Setting up AlgoRaver in Sansar](https://github.com/mojoD/Sansar/wiki/Setting-up-AlgoRaver-in-Sansar)
