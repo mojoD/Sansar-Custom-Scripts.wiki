@@ -32,6 +32,17 @@ You can also drop the Volume Block in the Tempo Bin instead of a specific Beat B
 
 ## Stop Blocks
 
-There is a Stop Block on the white Special Shelves.  The Stop Block is normally used to stop an existing sample from playing.  Let's say that you are playing your mix and you want to stop the Synth Lead that is playing the next time it comes to the beginning of the looping sample.  To do this, you would grab the Stop Block that is playing  
+There is a Stop Block on the white Special Shelves.  The Stop Block is normally used to stop an existing sample from playing.  Let's say that you are playing your mix and you want to stop the Synth Lead that is playing the next time it comes to the beginning of the looping sample.  To do this, you would grab the Stop Block from the Special Rack and go over to the Beat Bin that is playing that Synth Lead and drop the Stop Block into that Lead Beat Bin.  The Stop Block will return to the Shelf to use again and the Synth Lead Sample will stop playing after it has finished playing the sample.  The actual Beat Block that was playing and was displayed above the Beat Bin will also return to it's place in the Sample Warehouse shelving.
+
+## Stopping the Song
+
+There is a special use of the Stop Block besides stopping individual loops/samples/tracks from playing.  If you select the Stop Block from the Special Shelf and drop it in the Tempo Block it will stop the entire song.  What it does is sends a message to each of the samples playing to stop playing after they complete there current loop.  Also, the Beat Blocks that are displayed along with the BPM Block being displayed will be returned to their positions in the Sample Warehouse Shelving,  
+
+## Conclusion
+
+So, there you have it.  Beat Blocks is easy to create Electronic Dance Music in Sansar.  A couple of caveats though while using it.
+
+  * Sansar is a shared server and you only can control it to a certain extent with the API Scripting.  The major concern is that I cannot guarantee the timing of the samples in relation with each other like I could in other music software I have written.  Therefore, you may hear beats not synching like they should.  This is much like lag from a graphics in Sansar.  I have done the best I could to write synching recovery into the software that will eventually get things back in synch, but, some momentary glitches may occur.  If it bothers you ...... go bug Linden Labs to provide some type of assured timing for developers.  
+   * If you have never done Live DJing before you may not be aware of some techniques that will help you.  
 
  
