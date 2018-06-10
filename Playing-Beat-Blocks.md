@@ -43,6 +43,18 @@ There is a special use of the Stop Block besides stopping individual loops/sampl
 So, there you have it.  Beat Blocks is easy to create Electronic Dance Music in Sansar.  A couple of caveats though while using it.
 
   * Sansar is a shared server and you only can control it to a certain extent with the API Scripting.  The major concern is that I cannot guarantee the timing of the samples in relation with each other like I could in other music software I have written.  Therefore, you may hear beats not synching like they should.  This is much like lag from a graphics in Sansar.  I have done the best I could to write synching recovery into the software that will eventually get things back in synch, but, some momentary glitches may occur.  If it bothers you ...... go bug Linden Labs to provide some type of assured timing for developers.  
-   * If you have never done Live DJing before you may not be aware of some techniques that will help you.  
+   * If you have never done Live DJing before you may not be aware of some techniques that will help you.  It is much like playing a music instrument and it takes practice.  In particular, you have to be very aware of when you drop the beat block in the beat bin.  For example, let's say you have a sample that is the main theme and is playing and it is 32 beats long.  The Beat Block software works on a 4 beat click synching track.  That means you want to drop your beat block into the beat sometime before (4 -8 beat) before the new theme is going to start over if you want it to be in synch.  So, again while it is fun just to grab beat blocks and throw them in.  It takes practice and planning with your samples/beat blocks that you want to use in a song to get good at creating a "killer mix".  
+   
+## Contact
+
+Contact Granddad GotMojo in Sansar if you have any questions or suggestions.  I will try to set up regular practice sessions where I will be practicing my live DJ sets and will help you with your yours.  
+
+## Future
+
+I have released this as public domain.  If you are interested in the code it is here in github.  Depending on how well this works in Sansar, I plan on creating a number of Experiences in Sansar going forward using versions of this Software.  They will be different in the music Genre they will address.  I have been an avid collector of best public domain samples over the last 20 years, so, the samples in the Techno Experience barely scratch the surface.  So, I plan on setting up other EDM related Experiences, like House, and Chill, as well as, Experiences for Funk Music, Rock Music, and Jazz.  So look for them if Techno is not your style.
+
+## Shameless Plub
+
+I am a working musician and music producer (although officially retired).  I plan on DJing in Second Life playing my Music I have recorded in my Studio over the past years, as well as, new stuff still being produced.  I play a genre I have called Retro Remix which is Classic Rock that has been EDMized.  Also, I am doing a lot of ElectroSwing music which is classic Jazz Swing music that has been made more danceable.  I also have a huge collection of Singer/Songwriter stuff I have recorded that I would like to share with Sansar Residents and play a lot of blues that I may even play live in Sansar.  So, if you are looking to have a music event and my styles fit ..... send me a message.
 
  
