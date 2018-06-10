@@ -2,9 +2,13 @@
 
 Beat Blocks is an experience in Sansar where you can do you own Live DJing.  You can create music by adding beats to build up a song.  The main component for building up a song is the Beat Block.  A Beat Block is a 1/2 meter cube that is initially stored on shelves that are in the Sample Warehouse.  These shelves are on the right hand side when you enter the experience.  Each Beat Block contains a sample which is basically a short recording of music.  Examples of samples are drum beats, bass lines, guitar riffs, keyboard riffs, lead riffs, pads, risers, etc.  All the basics of modern Electronic Music.  There are over 400 Beat Blocks and corresponding samples in the Techno Experience using Beat Blocks.  These samples are arranged on Shelves by Instrument Type.  There is a shelf for Drums, Bass, Guitar & Keyboard Instruments, Leads & Vocals, Effects and Pads (Strings and Ambiance).
 
+Picture of Beat Blocks on Shelves
+
 ## Starting Beat Blocks
 
 As you enter the Experience to your left you will see a sign that says either "On" or "Off".  If it is "Off" you must go step on the button on the floor under the sign that says "Stand on to Start Beat Blocks".  If the sign says "On" and you step on the Button it will reset the Scene back to the original state, but, will also kick who ever is in Experience out and log you all back in.  This Reset by stepping on the button again is kind of a **PANIC** if everything is all of sudden all messed up.  Don't use this reset if you only want to start a new song.  You will learn to do that later by using the Special Stop Beat Blocks.
+
+Picture of Beat Block Sign and standing on it
 
 ## Setting the Tempo
 
@@ -12,11 +16,17 @@ If the Sign says "On", the first thing you need to do to begin making music is s
 
 You select the Beats Per Minute block and click on it to grab it.  Then you carry it over to the Tempo Beat Bin which is to the left of you when you first enter the Experience.  You carefully drop the BPM Block into the Tempo Bin and you will hear a claves that will click every four beats.  This basically is what is known as a click track.  All the other beats you lay down will sync to this initial tempo "click" track.  
 
+Picture of Tempo Bin with Beat Block in Display
+
 Be aware that you cannot change the tempo in the middle of a song currently.  It can only be done when starting a news song.
 
 ## Adding the Beats
 
-You have started Beat Blocks and you have selected Tempo and now the real fun begins.  You can go now to the other shelves and select beat blocks and then go place them in the Beat Bin.  A second or so after you have placed the beat block in the bin it will move from the floor of the beat bin to above the beat bin to display the beat block being played.  As an aside, the display position of the playing beat block is also visible from the attache Club Beat Blocks Dance Club so people dancing can see what Beats you are Selecting to build your awesome Mix.  
+You have started Beat Blocks and you have selected Tempo and now the real fun begins.  You can go now to the other shelves and select beat blocks and then go place them in the Beat Bin.  A second or so after you have placed the beat block in the bin it will move from the floor of the beat bin to above the beat bin to display the beat block being played.  As an aside, the display position of the playing beat block is also visible from the attache Club Beat Blocks Dance Club so people dancing can see what Beats you are Selecting to build your awesome Mix.  So, you might want to encourage your friends and fans to watch your beat making from the club looking down into your running around and making beat blocks.  Instead of being in the main Beat Block area getting in your way.
+
+Picture of Beat Bins with many Beat Bins Playing
+Picture of Inside Club
+Picture of Beat Blocks Displayed from inside Club
 
 The initial version of Beat Blocks is known as the Raver Mode.  In Raver Mode you can select whatever beat block you want and drop them in any bin besides the Tempo Bin in any order you want to.  It is up to you to make the beats and generate tasty song.  The Beat Bins have suggested beat block types to be dropped into them to keep the music fairly balanced, but, in Raver mode anything goes so you could drop all Drum Beat Blocks into them or all Effects Blocks if you want to create a "Awesome Mess".  There will be later versions of Beat Blocks that will have games embedded that will force only certain types of beat blocks in certain bins.  But for Raver mode it is Free Stylin.
 
@@ -27,6 +37,8 @@ Let's say that you have place the Fourth_Floor Drums Beat Block in the Drums Bea
 ## Adjusting the Mix
 
 After you have a few Beat Blocks in the Beat Bins and a Mix is playing you can adjust the volumes of the various Beat Block Samples using the Special Volume Blocks.  These Special Volume Blocks are in white Special Shelf where you got your BPM blocks for setting the Tempo.  The Volume Blocks are gray colored and you can adjust the volume of the mix.  Let's say that the Guitar Beat Block you selected and are playing in the Instrument Bin is just too loud.  You select a Volume Block, let's say the Volume -3 Block, walk over to the Instrument Bin playing that annoying loud guitar and drop it in the Beat Bin.  The volume is then adjusted down by 3 decibels the next time the guitar sample comes round to play.   Don't forget that a decibel is not a volume setting.  When you select the Decibel -10 volume it will lower the volume by 10 decibels which means it will turn it down by half.  10 decibels up means make the sound twice as loud, -10 decibels means make it half as loud.  So, -3 decibels will roughly lower it 30 percent in volume.
+
+Picture of Volume Blocks
 
 You can also drop the Volume Block in the Tempo Bin instead of a specific Beat Bin.  What this does is adjusts all the track volumes down or up by whatever Volume Block you have selected.  In other words it is much like a Master Volume Console.  
 
@@ -53,7 +65,9 @@ Contact Granddad GotMojo in Sansar if you have any questions or suggestions.  I 
 
 I have released this as public domain.  If you are interested in the code it is here in github.  Depending on how well this works in Sansar, I plan on creating a number of Experiences in Sansar going forward using versions of this Software.  They will be different in the music Genre they will address.  I have been an avid collector of best public domain samples over the last 20 years, so, the samples in the Techno Experience barely scratch the surface.  So, I plan on setting up other EDM related Experiences, like House, and Chill, as well as, Experiences for Funk Music, Rock Music, and Jazz.  So look for them if Techno is not your style.
 
-## Shameless Plub
+## Shameless Plug
+
+Picture of me DJing
 
 I am a working musician and music producer (although officially retired).  I plan on DJing in Second Life playing my Music I have recorded in my Studio over the past years, as well as, new stuff still being produced.  I play a genre I have called Retro Remix which is Classic Rock that has been EDMized.  Also, I am doing a lot of ElectroSwing music which is classic Jazz Swing music that has been made more danceable.  I also have a huge collection of Singer/Songwriter stuff I have recorded that I would like to share with Sansar Residents and play a lot of blues that I may even play live in Sansar.  So, if you are looking to have a music event and my styles fit ..... send me a message.
 
