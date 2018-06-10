@@ -1,5 +1,7 @@
 Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers how to set up and play the gotMojo stand alone musical instruments that were built for Sansar, as well as, how to use the gotMojo AlgoRaver for creating EDM music in Sansar.  The major sections of this Wiki are:
 
+* **Beat Blocks**
+  * [Playing Beat Blocks]
 * **Stand Alone Musical Instruments**
   * [Setting up Stand Alone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Setting-up-Stand-Alone-Musical-Instruments-in-Sansar)
   * [Playing StandAlone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Playing-StandAlone-Musical-Instruments-in-Sansar)
