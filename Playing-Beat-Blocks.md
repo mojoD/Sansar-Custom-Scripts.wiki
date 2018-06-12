@@ -56,6 +56,12 @@ There is a Stop Block on the white Special Shelves.  The Stop Block is normally 
 
 There is a special use of the Stop Block besides stopping individual loops/samples/tracks from playing.  If you select the Stop Block from the Special Shelf and drop it in the Tempo Block it will stop the entire song.  What it does is sends a message to each of the samples playing to stop playing after they complete there current loop.  Also, the Beat Blocks that are displayed along with the BPM Block being displayed will be returned to their positions in the Sample Warehouse Shelving,  
 
+## PANIC!!!!! Reset the Scene
+
+If everything starts going crazy either sound wise of blocks flying everywhere ..... you can always Reset the Scene.  This is done by stepping on the "Stand on to Start Beat Blocks" Button again.  This will give you a Warning, but, you can then choose to reset the scene.  This will kick whoever is in the scene, including you, out of the experience and reload it.  Use it if you have to, but, please just don't do it to grief people!
+
+Picture of Resetting
+
 ## Conclusion
 
 So, there you have it.  Beat Blocks is easy to create Electronic Dance Music in Sansar.  A couple of caveats though while using it.
