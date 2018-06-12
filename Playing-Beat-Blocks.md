@@ -22,7 +22,7 @@ If the Sign says "On", the first thing you need to do to begin making music is s
 
 You select the Beats Per Minute block and click on it to grab it.  Then you carry it over to the Tempo Beat Bin which is to the left of you when you first enter the Experience.  You carefully drop the BPM Block into the Tempo Bin and you will hear the claves that will click every four beats.  This basically is what is known as a click track.  All the other beats you lay down will sync to this initial tempo "click" track.  
 
-![](https://github.com/mojoD/Sansar/blob/master/images/BPM Displayed.png)
+![](https://github.com/mojoD/Sansar/blob/master/images/BPMDisplayed.png)
 
 Be aware that you cannot change the tempo in the middle of a song currently.  It can only be done when starting a new song.
 
@@ -30,9 +30,9 @@ Be aware that you cannot change the tempo in the middle of a song currently.  It
 
 You have started Beat Blocks and you have selected Tempo and now the real fun begins.  You can go now to the other shelves and select beat blocks and then go place them in the Beat Bin.  A second or so after you have placed the beat block in the bin it will move from the floor of the beat bin to above the beat bin to display the beat block being played.  As an aside, the display position of the playing beat block is also visible from the attached **Club Beat Blocks Dance Club** so people dancing can see what Beats you are selecting to build your awesome Mix.  So, you might want to encourage your friends and fans to watch your beat making from the club looking down into your running around and making beat blocks.  Instead of being in the main Beat Block area getting in your way.
 
-Picture of Beat Bins with many Beat Bins Playing
-Picture of Inside Club
-Picture of Beat Blocks Displayed from inside Club
+![](https://github.com/mojoD/Sansar/blob/master/images/BeatBlocksPlaying.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/BeatBlocksPlayingfrominsideClub.png)
 
 The initial version of Beat Blocks is known as the Raver Mode.  In Raver Mode you can select whatever beat block you want and drop them in any bin besides the Tempo Bin in any order you want to.  It is up to you to make the beats and generate tasty song.  The Beat Bins have suggested beat block types to be dropped into them to keep the music fairly balanced, but, in Raver mode anything goes so you could drop all Drum Beat Blocks into them or all Effects Blocks if you want to create a "Awesome Mess".  There will be later versions of Beat Blocks that will have games embedded that will force only certain types of beat blocks in certain bins.  But for Raver mode it is Free Stylin.
 
@@ -44,7 +44,7 @@ Let's say that you have placed the Fourth_Floor Drums Beat Block in the Drums Be
 
 After you have a few Beat Blocks in the Beat Bins and a Mix is playing you can adjust the volumes of the various Beat Block Samples using the Special Volume Blocks.  These Special Volume Blocks are in white Special Shelf where you got your BPM blocks for setting the Tempo.  The Volume Blocks are gray colored and you can adjust the volume of the mix.  Let's say that the Guitar Beat Block you selected and is playing in the Instrument Bin is just too loud.  You select a Volume Block, let's say the Volume -3 Block, walk over to the Instrument Bin playing that annoying loud guitar and drop it in the Beat Bin.  The volume is then adjusted down by 3 decibels the next time the guitar sample comes round to play.   Don't forget that a decibel is not a volume setting.  When you select the Decibel -10 volume it will lower the volume by 10 decibels which means it will turn it down by half.  10 decibels up means make the sound twice as loud, -10 decibels means make it half as loud.  So, -3 decibels will roughly lower it 30 percent in volume.
 
-Picture of Volume Blocks
+![](https://github.com/mojoD/Sansar/blob/master/images/VoumeBlocks.png)
 
 You can also drop the Volume Block in the Tempo Bin instead of a specific Beat Bin.  What this does is adjusts all the track volumes down or up by whatever Volume Block you have selected.  In other words it is much like a Master Volume Console.  
 
@@ -60,7 +60,7 @@ There is a special use of the Stop Block besides stopping individual loops/sampl
 
 If everything starts going crazy either sound wise of blocks flying everywhere ..... you can always Reset the Scene.  This is done by stepping on the "Stand on to Start Beat Blocks" Button again.  This will give you a Warning, but, you can then choose to reset the scene.  This will kick whoever is in the scene, including you, out of the experience and reload it.  Use it if you have to, but, please just don't do it to grief people!
 
-Picture of Resetting
+![](https://github.com/mojoD/Sansar/blob/master/images/ResetScene.png)
 
 ## Conclusion
 
@@ -79,12 +79,10 @@ I have released this as public domain software.  If you are interested in the co
 
 ## Shameless Plug
 
-Picture of me DJing
-
 I am a working musician and music producer (although officially retired).  I plan on DJing in Sansar playing my Music I have recorded in my Studio over the past few years, as well as, new stuff still being produced.  I play a genre I call Retro Remix which is Classic Rock that has been EDMized.  Also, I am doing a lot of ElectroSwing music which is classic Jazz Swing music that has been made more danceable.  I also have a huge collection of Singer/Songwriter stuff I have recorded that I would like to share with Sansar Residents and play a lot of blues that I may even play live in Sansar.  So, if you are looking to have a music event and my styles fit ..... send me a message.
 
-Link to You Tube Site
+[Granddad GotMojo YouTube](https://www.youtube.com/channel/UCsDGm8jg3BTLFGIdRQok7WA/playlists?view_as=subscriber)
 
 If you would like to support my Music Efforts and supplement my paltry fixed income consider buying something on my Sansar Store:
 
-Link to Store
+[Granddad GotMojo Sansar Store](https://store.sansar.com/store/GranddadGotMojo)
