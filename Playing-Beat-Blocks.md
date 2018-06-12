@@ -8,7 +8,7 @@ Beat Blocks is an experience in Sansar where you can do you own Live DJing.  You
 
 As you enter the Experience to your left you will see a sign that says either "On" or "Off".  If it is "Off" you must go step on the button on the floor under the sign that says "Stand on to Start Beat Blocks" and then after the sign turns to "On" start building up your beats.  If the sign says "On" and you step on the Button it will reset the Scene back to the original state, but, will also kick who ever is in Experience out and log you all back in.  This Reset by stepping on the button again is kind of a **PANIC** if everything is all of sudden all messed up.  Don't use this reset if you only want to start a new song.  You will learn to do that later by using the Special Stop Beat Blocks.
 
-Picture of Beat Block Sign and standing on it
+![](https://github.com/mojoD/Sansar/blob/master/images/StartButton.png)
 
 ## Setting the Tempo
 
@@ -22,7 +22,7 @@ If the Sign says "On", the first thing you need to do to begin making music is s
 
 You select the Beats Per Minute block and click on it to grab it.  Then you carry it over to the Tempo Beat Bin which is to the left of you when you first enter the Experience.  You carefully drop the BPM Block into the Tempo Bin and you will hear the claves that will click every four beats.  This basically is what is known as a click track.  All the other beats you lay down will sync to this initial tempo "click" track.  
 
-Picture of Tempo Bin with Beat Block in Display
+![](https://github.com/mojoD/Sansar/blob/master/images/BPM Displayed.png)
 
 Be aware that you cannot change the tempo in the middle of a song currently.  It can only be done when starting a new song.
 
