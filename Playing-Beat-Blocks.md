@@ -2,7 +2,7 @@
 
 Beat Blocks is an experience in Sansar where you can do you own Live DJing.  You can create music by adding beats to build up a song.  The main component for building up a song is the Beat Block.  A Beat Block is a 1/2 meter cube that is initially stored on shelves that are in the Sample Warehouse.  These shelves are on the right hand side when you enter the Experience.  Each Beat Block contains a sample which is basically a short recording of music.  Examples of samples are drum beats, bass lines, guitar riffs, keyboard riffs, lead riffs, pads, risers, etc.  All the basics of modern Electronic Music.  There are over 400 Beat Blocks and corresponding samples in the Techno Experience using Beat Blocks.  These samples are arranged on Shelves by Instrument Type.  There is a shelf for Drums, Bass, Guitar & Keyboard Instruments, Leads & Vocals, Effects and Pads (Strings and Ambiance).
 
-![](https://github.com/mojoD/Sansar/blob/master/images/Sansar/images/BeatBlocksOnShelves.png)
+![](https://github.com/mojoD/Sansar/blob/master/BeatBlocksOnShelves.png)
 
 ## Starting Beat Blocks
 
