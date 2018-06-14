@@ -18,7 +18,7 @@ The second script in the Trigger Volume is the Stand Alone Musical Instrument, l
 
 In many cases, the Stand Alone Instrument was intended to have more than one set of sounds associated with them.  For example, the StandAloneOrgan.cs script, was intended to have a Rock Organ, Church Organ and Percussive/Jazz Organ available to it.  Therefore you would have 3 Sample Pack scripts and the Stand Alone Instrument Script in the Trigger Volume.  Initially the StandAloneOrgan script is set to play the Rock (B3) Organ.  But, you can change the instrument to play either Church Organ or the Percussive Organ using the /jam commmand in the chat window.
 
-The syntax for changing the instrument is **/jam inst(jazzorgan)** to change from the Rock Organ to the Percussive/Jazz Organ.  To change it back to the Rock Organ it is **/jam inst(b3)**.  The sample packs that are intended for the stand alone instrument are written to the chat window when you first enter the trigger volume.
+The syntax for changing the instrument is **/inst(jazzorgan)** to change from the Rock Organ to the Percussive/Jazz Organ.  To change it back to the Rock Organ it is **/inst(b3)**.  The sample packs that are intended for the stand alone instrument are written to the chat window when you first enter the trigger volume.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/chatmessage.png)
 
