@@ -37,22 +37,16 @@
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Create%20Trigger%20Volume.png)
 
+## Add Stand Alone Instrument Script to Trigger Volume and Configure It
 
-## Add Sample Pack Scripts to Trigger Volume
+![](https://github.com/mojoD/Sansar/blob/master/images/ConfigureStandAloneInstrument.png)
 
-![](https://github.com/mojoD/Sansar/blob/master/images/Add%20Sample%20Pack%20Script%20to%20object.png)
+## Add Sample Pack Scripts to Trigger Volume and Configure Them
 
-
-## Configure Sample Pack Scripts to Add Samples Files
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Add%20Samples%20to%20Sample%20Pack%20Script.png)
+![](https://github.com/mojoD/Sansar/blob/master/images/ConfigureSamplePackforStandAloneInstrument.png)
 
 ## The samples to add to the specific sample pack script are documented here:  [Sample Pack Contents](https://github.com/mojoD/Sansar/wiki/Available-Sample-Packs-and-Samples)
 
-
-## Add Stand Alone Instrument Script to Trigger Volume
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Select%20Stand%20Alone%20Instrument%20Script.png)
 
 # Playing the Stand Alone Music Instrument
 
