@@ -41,6 +41,12 @@
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/ConfigureStandAloneInstrument.png)
 
+The scale option takes two arguments.  The first is the base note of the scale/chord you are selecting.  In this example it is c2 which means it selecting the second c on a piano keyboard as the starting note.  The second argument is the scale or chord.  In this example it is the chromatic scale (which is the 12 notes of the chromatic scale) per octave.  There are many prebuilt scales and chords that you can use as the second parameter in the scale option.  They are documented [here](https://github.com/mojoD/Sansar/wiki/Scales-and-Chords).
+
+The next option is the name of the instrument/voice to use.  This is the name of the instrument in the sample pack.  In this case it is piano.  The instruments that you put in the parenthesis next to inst (i.e. piano in the example) are documented [here](https://github.com/mojoD/Sansar/wiki/Available-Instruments).
+
+The last option is a welcome message that will be displayed in chat when the person enters the trigger volume to play the stand alone instrument.  
+
 ## Add Sample Pack Scripts to Trigger Volume and Configure Them
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/ConfigureSamplePackforStandAloneInstrument.png)
