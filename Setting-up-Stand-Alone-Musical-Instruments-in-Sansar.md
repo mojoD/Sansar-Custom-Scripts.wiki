@@ -51,7 +51,7 @@ The last option is a welcome message that will be displayed in chat when the per
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/ConfigureSamplePackforStandAloneInstrument.png)
 
-## The samples to add to the specific sample pack script are documented here:  [Sample Pack Contents](https://github.com/mojoD/Sansar/wiki/Available-Sample-Packs-and-Samples)
+You use the CustomSamplePack28.cs script for all instances of the Sample Packs associated with the StandAlone Instrument.  The sample packs needed for each instrument (i.e. piano) are:  [Sample Pack Contents](https://github.com/mojoD/Sansar/wiki/Available-Sample-Packs-and-Samples)
 
 
 # Playing the Stand Alone Music Instrument
