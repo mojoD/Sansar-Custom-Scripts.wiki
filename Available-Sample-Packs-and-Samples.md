@@ -19,6 +19,15 @@ In Sansar, you can only make the samples available to the AlgoRaver by configuri
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/drum8.png)
 
+### Moog Sample Pack
+![](https://github.com/mojoD/Sansar/blob/master/images/moog1.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/moog2.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/moog3.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/moog4.png)
+
 ### Piano Sample Pack
 ![](https://github.com/mojoD/Sansar/blob/master/images/piano1.png)
 
@@ -32,3 +41,21 @@ In Sansar, you can only make the samples available to the AlgoRaver by configuri
 ![](https://github.com/mojoD/Sansar/blob/master/images/RockOrgan.png)
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/ChurchOrgan.png)
+
+### Steel Drum Sample Pack
+![](https://github.com/mojoD/Sansar/blob/master/images/steeldrum.png)
+
+### Vibes Drum Sample Pack
+![](https://github.com/mojoD/Sansar/blob/master/images/vibes1.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Vibes2.png)
+
+### Vibes Drum Sample Pack
+![](https://github.com/mojoD/Sansar/blob/master/images/Yamaha1.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Yamaha2.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Yamaha3.png)
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Yamaha4.png)
+
