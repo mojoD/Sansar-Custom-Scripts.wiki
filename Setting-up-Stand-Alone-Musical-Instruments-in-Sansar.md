@@ -62,7 +62,7 @@ Save and build the experience.  To play the instrument just enter the area you p
 
 If you have loaded more than one sample pack, this means that you have different instruments/voices loaded for the Stand Alone Instrument.  For example, the Moog Synthesizer has at least two sample packs loaded which represent a saw wave and a square wave.  The instrument names are saw and square.  Let's say you have set up the StandAlone Instrument to be "saw". You can change the instrument that is being played to the square wave instrument by going to the chat window and typing:
 
-/inst(square)
+## /inst(square)
 
 The instruments that you put in the parenthesis next to inst (i.e. piano in the example) are documented [here](https://github.com/mojoD/Sansar/wiki/Available-Instruments).
 
