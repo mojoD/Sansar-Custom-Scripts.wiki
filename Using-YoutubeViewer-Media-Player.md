@@ -14,7 +14,7 @@ The GranddadGotMojo Youtube Viewer is used in Sansar for playing Youtube Videos.
 * Help via a chat command
 
 ## Setting Up The Youtube Viewer
-The Media Player requires the GranddadGotMojo Media Screen and the YoutubeViewer Sansar Script.  In addition the GranddadGotMojo Media Player Console can be used.  The Media Screen is placed in your Scene.  In addition a Trigger Volume should be placed in your scene.  The YoutubeViewer Script is placed in the Trigger Volume.  The Script will not start in the Sansar Scene until Triggered via an Avatar contacting the Trigger Volume.  The YoutubeViewer is configured in edit by editing the Youtube script.  
+The Media Player requires the GranddadGotMojo Media Screen and the YoutubeViewer Sansar Script.  In addition the GranddadGotMojo Media Player Console can be used.  The Media Screen is placed in your Scene.  In addition a Trigger Volume should be placed in your scene.  The YoutubeViewer Script is placed in the Trigger Volume.  The Script will not start in the Sansar Scene until Triggered via an Avatar contacting the Trigger Volume.  The YoutubeViewer is configured in edit by editing the YoutubeViewer script.  
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/YoutubeViewerConfig.png)
 
