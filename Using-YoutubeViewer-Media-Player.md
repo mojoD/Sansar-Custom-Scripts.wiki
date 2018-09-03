@@ -1,4 +1,4 @@
-The GranddadGotMojo Media Player is used in Sansar for playing Youtube Videos.
+The GranddadGotMojo Youtube Viewer is used in Sansar for playing Youtube Videos.
 
 ## Major Features
 * Plays Youtube Videos
