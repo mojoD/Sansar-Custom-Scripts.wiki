@@ -36,7 +36,7 @@ The Youtube Viewer can be controlled via a Chat Window Interface or using the op
 * **/commands** - displays the commands in chat with what they do.
 
 Here is a Youtube Video showing all the features:
-* link here
+* https://www.youtube.com/watch?v=B2qQoMjWpWo
 
 
 
