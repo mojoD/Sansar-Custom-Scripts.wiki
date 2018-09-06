@@ -20,7 +20,9 @@ The Media Player requires the GranddadGotMojo Media Screen and the YoutubeViewer
 
 The fields to configure are:
 * **Script**  - select YoutubeViewer from the drop down list.
-* **UsersToListenTo** - type the list of users that you want to be able to control the Media Player.  If you want anybody to control it the type in ALL instead of a list of users.
+* **UsersToListenTo** - type the list of users that you want to be able to control the Media Player.  If you want anybody to control it the type in ALL instead of a list of users.  Defaults to ALL when you initially load it.
+* **Height** - Height of the logical screen on the media screen surface.  Only use this if you are not using the script in the GranddadGotMojo Media Screen.
+* **Width** - Width of the logical screen on the media screen surface.  Only use this if you are not using the script in the GranddadGotMojo Media Screen.
 * **Play1 - Play15** - enter up to 15 Youtube URLs to be preloaded to play.
 
 ## Using the Youtube Viewer
