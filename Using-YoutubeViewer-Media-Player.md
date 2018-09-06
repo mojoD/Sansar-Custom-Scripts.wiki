@@ -16,7 +16,7 @@ The GranddadGotMojo Youtube Viewer is used in Sansar for playing Youtube Videos.
 ## Setting Up The Youtube Viewer
 The Media Player requires the GranddadGotMojo Media Screen and the YoutubeViewer Sansar Script. The Media Screen is placed in your Scene.  You get into Sansar in edit and place the Media Screen and then add the YoutubeViewer Script to the Media Screen.  The Media Screen will work without changing any of the preconfigured values on the script.  These configuration values can be changed to add features to the Script.  The YoutubeViewer is configured in edit by editing the YoutubeViewer script.  
 
-![](https://github.com/mojoD/Sansar/blob/master/images/YoutubeViewerConfig.png)
+![](https://github.com/mojoD/Sansar/blob/master/images/YoutubeViewerConfig2.png)
 
 The fields to configure are:
 * **Script**  - select YoutubeViewer from the drop down list.
