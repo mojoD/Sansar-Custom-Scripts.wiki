@@ -1,16 +1,17 @@
 The GranddadGotMojo Youtube Viewer is used in Sansar for playing Youtube Videos.
 
 ## Major Features
-* Plays Youtube Videos
-* Full Screen Mode
-* Ad Free
+* Plays all Videos
+* Accepts youtu.be shortened format videos
+* Full Screen Mode for Youtube Videos
+* Ad Free in Full Screen Mode
 * Play New Videos via Chat Dialog
-* Will accept video commands only if user is on configured control list
-* Pause Videos
-* Resume Videos from where Paused
-* Stop Video
+* Has a Control List where you can set who you want to control videos playing
+* Pause Videos Full Screen Videos
+* Resume Videos from where Paused for Full Screen Videos
+* Stop Video for Full Screen Videos
 * Preconfigure up to 15 videos that can be played via play1 - play15 chat commands
-* Control Volume of Video while playing
+* Control Volume of Video while playing for Full Screen Videos
 * Help via a chat command
 
 ## Setting Up The Youtube Viewer
@@ -36,6 +37,13 @@ The Youtube Viewer can be controlled via a Chat Window Interface or using the op
 * **/stop** - stops the video playing and the media screen goes black.
 * **/volume 30** - changes the volume.  Volume is from 0 to 100.  The video starts with volume at 50.  So, volume 30 lowers the volume and volume 60 raises the volume.  Volume 0 mutes the volume.
 * **/commands** - displays the commands in chat with what they do.
+
+**Special Command to Force Videos**
+When uploading videos are uploaded the set their permissions to not allow people to embed their videos.  They can only be played from the Youtube Site.  If you have one of these videos you will get the following error screen:
+
+
+In order to play this type of video in the Granddad GotMojo Media Player there is a special command:
+* **/forcevideo YoutubeVideoURL** - will play this type of video from the Youtube Site in a non full screen mode.
 
 Here is a Youtube Video showing all the features:
 * https://www.youtube.com/watch?v=B2qQoMjWpWo
