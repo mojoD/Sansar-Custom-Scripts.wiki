@@ -41,7 +41,7 @@ The Youtube Viewer can be controlled via a Chat Window Interface or using the op
 **Special Command to Force Videos**
 When uploading videos are uploaded the set their permissions to not allow people to embed their videos.  They can only be played from the Youtube Site.  If you have one of these videos you will get the following error screen:
 
-![](https://github.com/mojoD/Sansar/blob/master/images/YoutubeViewerConfig2.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/videounavailable.png)
 
 In order to play this type of video in the Granddad GotMojo Media Player there is a special command:
 * **/forcevideo YoutubeVideoURL** - will play this type of video from the Youtube Site in a non full screen mode.
