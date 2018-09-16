@@ -39,7 +39,7 @@ The Youtube Viewer can be controlled via a Chat Window Interface or using the op
 * **/commands** - displays the commands in chat with what they do.
 
 **Special Command to Force Videos**
-When uploading videos are uploaded the set their permissions to not allow people to embed their videos.  They can only be played from the Youtube Site.  If you have one of these videos you will get the following error screen:
+When uploading videos some people set their permissions to not allow people to embed their videos outside of Youtube.  They can only be played from within the Youtube Site.  If you have one of these videos you will get the following error screen:
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/videounavailable.png)
 
