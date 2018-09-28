@@ -3,7 +3,7 @@ Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers
 * **Media Player**
   * [Using Media Player](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/Using-the-Granddad-GotMojo-Media-Player)
 * **Timed Slide Show**
-  * [Using Timed Slide Show](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/Using-the-Granddad-GotMojo-Media-Player)
+  * [Using Timed Slide Show](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/Timed-Slide-Show)
 * **Beat Blocks**
   * [Playing Beat Blocks](https://github.com/mojoD/Sansar/wiki/Playing-Beat-Blocks)
 * **Stand Alone Musical Instruments**
