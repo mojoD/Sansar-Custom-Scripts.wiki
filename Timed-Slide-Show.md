@@ -4,10 +4,40 @@ The Timed Slide Show Script is used to play slides that have delays between the 
 
 ### Loading Materials
 
-Load the SlideShowPlayer into a Scene.  Right 
-When you set up a Boombox you must put at least two scripts in the Trigger Volume.  The first script you must load is the boombox.cs script which is the actual programming for the boombox functionality.  The Boombox is controlled via a set of chat commands inside of Sansar (see next Section). 
+You change the slides you want to show by changing the textures once the Slide Show Player has been placed in a scene.
 
-The next scripts you put in the Trigger Volume are the Sample Pack Scripts for the boombox.  Instead of short samples like in the Stand Alone Instruments, you will normally be loading full midi files or audio files that are songs when using the BoomBox.  The first parameter is the ScriptOrder parameter.  You put 1 if this is the first Sample Pack for the Boombox, 2 if it is the second Sample Pack for the Boombox, etc.  This keeps the loaded samples in order of the samples that have been configured.  In other words, the samples in the first Sample Pack will be loaded before the second Sample Pack.  In this way, you know what the next song will be (i.e. the next song in the configured Sample Pack Script after the one currently playing).  After the ScriptOrder parameter there are nine sample/midi files that you may load.  For example, this is an example of the first Sample Pack Script configuration (i.e. ScriptOrder = 1) along with 9 blues midi files that I loaded via the Custom Samples Pack that I use when using Boombox to play backing tracks for my jam practicing using the Stand Alone Instruments:
+* **Step1** - 
 
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide2.PNG)
 
+* **Step2** - 
 
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide3.PNG)
+
+* **Step3** - 
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide4.PNG)
+
+* **Step4** - 
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide5.PNG)
+
+* **Step5** - 
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide6.PNG)
+
+* **Step6** - 
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide7.PNG)
+
+### Configure Simple Collision Script in Trigger Volume
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide8.PNG)
+
+### Configure Timed Slide Show Script in Slide Show Player
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide9.PNG)
+
+### Configure Simple Sound in Slide Show Player
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide10.PNG)
