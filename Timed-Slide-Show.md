@@ -6,15 +6,15 @@ The Timed Slide Show Script is used to play slides that have delays between the 
 
 You change the slides you want to show by changing the textures once the Slide Show Player has been placed in a scene.
 
-* **Step1** - 
+* **Step1** - After placing the Slide Show Player in the Scene, right click the Slide Show Player in the scene objects.  Select the Materials option on the selection menu.  This will bring up the Materials Settings.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide2.PNG)
 
-* **Step2** - 
+* **Step2** - choose the slide texture you want to change.  Scroll down on the drop down selection menu and choose "Custom Texture File" and hit enter.  That will put you in a Windows File Select Dialog for your PC.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide3.PNG)
 
-* **Step3** - 
+* **Step3** - Select the Texture file you want to load into the Slide you are working on.  For best results, your texture should be a PNG file, with dimensions that are divisible by 4.  Also, the screen is a 4:3 ratio.  So, if your width should 1/3 bigger than your height.  Typical 4:3 settings are 640 X 480, 1280 X 960, etc.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide4.PNG)
 
