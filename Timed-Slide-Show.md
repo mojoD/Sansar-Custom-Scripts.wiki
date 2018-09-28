@@ -58,3 +58,13 @@ This script starts when it receives the Play Event and stops when it receives th
 ### Configure Simple Sound in Slide Show Player
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide10.PNG)
+
+A common use of a Timed Slide Show is to have it Synchronized with Audio (either a narrative or music).  To do this, you can use the Simple Sound Script which is also placed in the Slide Show Player object.
+
+ * **-> Play Sound** - is the message that the script is listening for to start the audio.  To sync with the Timed Slide Show Script it will listen for the same message from the Trigger Volume (i.e. SlideShowOn).
+
+* **-> Stop Sound** - is the message that the script is listening for to stop the audio playing.  To sync with the Timed Slide Show Script it will listen for the same message from the Trigger Volume (i.e. SlideShowOff).
+
+* **Sound** - the audio file that has previously been loaded into your inventory.  You choose it from a drop down list.
+
+There are many other settings that can be chosen, but, the default settings are fine to build a simple Karaoke type player.
