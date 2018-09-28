@@ -1,5 +1,10 @@
 The Timed Slide Show Script is used to play slides that have delays between the slides.  For example, it could play slide 1, wait 5 seconds, play slide 2, wait 10 seconds, play slide 9, wait 1 second, etc.  You can change the order of the slides to be played and the delay after each slide.  It has the ability to play 20 slides.  You put the graphics/textures you want to use on the slide by putting the Slide Show Player mesh into the scene and then changing the materials to the textures you want by choosing them to upload from your computer.  You can sync it to music by adding a simple sound script and using the same starting event to start both the Slide Show Script and the Simple Sound Script.  This makes it fairly easy to set up a Karaoke player.  
 
+Videos:
+
+* [Video of Karaoke using Timed Slide Show Script](https://www.youtube.com/watch?v=F7UjviTiLGU&t=25s)
+* [Video of How To Set Up Timed Slide Show](https://www.youtube.com/watch?v=SIYd5Hf43tQ&t=3s)
+
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide1.PNG)
 
 ### Loading Materials
