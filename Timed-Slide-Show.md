@@ -21,11 +21,11 @@ You change the slides you want to show by changing the textures once the Slide S
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide5.PNG)
 
-* **Step5** - After you have chosen your file it will be added to the Materials Settings.  You can change any of the other maps at this time as well.  
+* **Step5** - After you have chosen your file it will be added to the Materials Settings.  You can change any of the other maps at this time as well.  Choose Save Settings to add Texture.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide6.PNG)
 
-* **Step6** - After selecting your file it will 
+* **Step6** - After you have Saved the Material Settings the Import Textures Screen will be shown showing any errors with the upload or verifying it loaded correctly.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide7.PNG)
 
@@ -33,9 +33,27 @@ You change the slides you want to show by changing the textures once the Slide S
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide8.PNG)
 
+A Simple Collision Script is placed in a Trigger Volume.  When a person enters the Trigger Volume this script will execute.  You choose the Messages to send when the person enters the Trigger Volume and when they Leave.
+
+* **On Agent Collide =>** - Enter the message/event that will be sent when a person enters the Trigger Volume and triggers the Collision Script.  In this example, SlideShowOn is the message sent.
+
+* **On Agent Exit =>** - Enter the message/event that will be sent when a person leaves the Trigger Volume.  In this example, SlideShowOff is the message sent.
+
 ### Configure Timed Slide Show Script in Slide Show Player
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide9.PNG)
+
+This script starts when it receives the Play Event and stops when it receives the Stop Event.  It will listen for these events and when it sees them (i.e. a person steps into the Trigger Volume sending the SlideShowOn event) it will start or stop the script processing.  It will play the Slides (which you saw how to put textures on) based on a slide number and a timer which is the delay before the next slide will change.
+
+* **Play Event** - event being listened for to start playing the slide show.
+
+* **Stop Event** - event being listened for to stop playing the slide show and return to the first slide.
+
+* **Slides To Play** - a comma delimited string with no spaces, that contains the slides order to play in order when the slide show plays.  Slide numbers can be in any order and repeated if necessary.  Only 1 through 20 can be entered as there are only 20 slides in the Slide Show Player.
+
+* **Slide Timing** - a comma delimited string with no spaces, that is the delay after each slide in whole seconds.  In this example, Slide 1 is shown for a delay of 11 seconds, then Slide 2 is shown for a delay of 20 seconds, etc.  The seconds are whole integers (no decimals).
+
+* **Loop** - identifies if you want the slide show to loop after it has finished playing all the slides in the Slides To Play with the corresponding time delays in Slide Timing.
 
 ### Configure Simple Sound in Slide Show Player
 
