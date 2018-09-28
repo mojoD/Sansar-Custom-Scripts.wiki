@@ -10,23 +10,22 @@ You change the slides you want to show by changing the textures once the Slide S
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide2.PNG)
 
-* **Step2** - choose the slide texture you want to change.  Scroll down on the drop down selection menu and choose "Custom Texture File" and hit enter.  That will put you in a Windows File Select Dialog for your PC.
-
+* **Step2** - choose the slide texture you want to change.  Scroll down on the drop down selection menu and choose "Custom Texture File" and hit enter. 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide3.PNG)
 
-* **Step3** - Select the Texture file you want to load into the Slide you are working on.  For best results, your texture should be a PNG file, with dimensions that are divisible by 4.  Also, the screen is a 4:3 ratio.  So, if your width should 1/3 bigger than your height.  Typical 4:3 settings are 640 X 480, 1280 X 960, etc.
+* **Step3** - Change the Albedo Map by selecting browse button.  This will bring up a Windows File Select Dialog for Textures to upload from your PC.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide4.PNG)
 
-* **Step4** - 
+* **Step4** - Select the Texture file you want to load into the Slide you are working on.  For best results, your texture should be a PNG file, with dimensions that are divisible by 4.  Also, the screen is a 4:3 ratio.  So, if your width should 1/3 bigger than your height.  Typical 4:3 settings are 640 X 480, 1280 X 960, etc.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide5.PNG)
 
-* **Step5** - 
+* **Step5** - After you have chosen your file it will be added to the Materials Settings.  You can change any of the other maps at this time as well.  
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide6.PNG)
 
-* **Step6** - 
+* **Step6** - After selecting your file it will 
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide7.PNG)
 
