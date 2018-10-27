@@ -10,8 +10,8 @@ The gotMojo Media Screen is used in Sansar for playing Youtube & other URL based
 * Stop Video for Full Screen Videos
 * Special Force Video to handle certain conditions (try if video returns video unavailable)
 * Preconfigure up to 15 videos that can be played via 
-** The play1 - play15 chat commands 
-** The Control Buttons 1 through 15 on the Bottom of the Screen
+    - The play1 - play15 chat commands 
+    - The Control Buttons 1 through 15 on the Bottom of the Screen
 * Load New Videos via Chat Dialog (/stream URL & /video URL)
 * Access Control List where you can set who you want to be able to change Videos in Chat
 * Control Volume of Video while playing
