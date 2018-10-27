@@ -1,34 +1,34 @@
-The GranddadGotMojo Youtube Viewer is used in Sansar for playing Youtube Videos.
+The gotMojo Media Screen is used in Sansar for playing Youtube & other URL based Videos.
 
 ## Major Features
-* Plays all Videos
-* Accepts youtu.be shortened format videos
-* Full Screen Mode for Youtube Videos
+* Control via Chat Window or Controls on Bottom of the Screen
+* Plays all Types of URL based Videos
+* Automatically plays in Full Screen Mode for Youtube Videos
 * Ad Free in Full Screen Mode
-* Play New Videos via Chat Dialog
-* Has a Control List where you can set who you want to control videos playing
 * Pause Videos Full Screen Videos
 * Resume Videos from where Paused for Full Screen Videos
 * Stop Video for Full Screen Videos
-* Preconfigure up to 15 videos that can be played via play1 - play15 chat commands
-* Control Volume of Video while playing for Full Screen Videos
-* Help via a chat command
+* Special Force Video to handle certain conditions (try if video returns video unavailable)
+* Preconfigure up to 15 videos that can be played via play1 - play15 chat commands and play buttons
+* Load New Videos via Chat Dialog (/stream URL & /video URL)
+* Access Control List where you can set who you want to be able to change Videos in Chat
+* Control Volume of Video while playing
 
 ## Setting Up The Youtube Viewer
-The Media Player requires the GranddadGotMojo Media Screen, an Audio Emitter and the YoutubeViewer Sansar Script. The Media Screen is placed in your Scene.  You get into Sansar in edit and place the Media Screen.  You then add an Audio Emitter.  No need to configure he Audio Emitter as the defaults work fine.  Lastly, you add the YoutubeViewer Script to the Media Screen.  The Media Screen will work without changing any of the Configuration values on the script.  These configuration values can be changed to add features to the Script.  The YoutubeViewer is configured in edit by editing the YoutubeViewer script.  
+The Media Player is preconfigured.  You can change some of the options via script configuration.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/YoutubeViewerConfig2.png)
 
 The fields you can configure are:
 * **Script**  - select YoutubeViewer from the drop down list.
 * **UsersToListenTo** - type the list of users that you want to be able to control the Media Player.  If you want anybody to control it the type in ALL instead of a list of users.  Defaults to ALL when you initially load it.
-* **Height** - Height of the logical screen on the media screen surface.  Only use this if you are not using the script in the GranddadGotMojo Media Screen.
-* **Width** - Width of the logical screen on the media screen surface.  Only use this if you are not using the script in the GranddadGotMojo Media Screen.
-* **Play1 - Play15** - enter up to 15 Youtube URLs to be preloaded to play.
+* **Height** - Height of the logical screen on the media screen surface.  Only use this if you are not using the script in the gotMojo Media Screen.
+* **Width** - Width of the logical screen on the media screen surface.  Only use this if you are not using the script in the gotMojo Media Screen.
+* **Play1 - Play15** - enter up to 15 Video URLs to be preloaded to play.
 
-## Using the Youtube Viewer
+## Using the gotMojo Media Screen
 
-The Youtube Viewer can be controlled via a Chat Window Interface or using the optional Youtube Viewer Control Console.  The chat commands to control it are:
+The Media Screen can be controlled via a Chat Window Interface or using the Control Console buttons on the bottom of the screen.  The chat commands to control it are:
 
 * **/video YoutubeVideoURL** - such as _**/video https://www.youtube.com/watch?v=rS1VmaB9JnM**_ This will start the video playing on the Media Screen.
 * **/play1** - is an example how to play the preconfigured video in slot play1 in the configured script.
@@ -43,8 +43,12 @@ When uploading videos some people set their permissions to not allow people to e
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/videounavailable.png)
 
-In order to play this type of video in the Granddad GotMojo Media Player there is a special command:
+In order to play this type of video in the gotMojo Media Player there is a special command:
 * **/forcevideo YoutubeVideoURL** - will play this type of video from the Youtube Site in a non full screen mode.
+
+The Controls on the Bottom of the panel can be used instead of chat commmands:
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/videounavailable.png)
 
 Here is a Youtube Video showing all the features:
 * https://www.youtube.com/watch?v=B2qQoMjWpWo
