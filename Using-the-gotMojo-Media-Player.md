@@ -16,7 +16,8 @@ The gotMojo Media Screen is used in Sansar for playing Youtube & other URL based
 * Access Control List where you can set who you want to be able to change Videos in Chat
 * Control Volume of Video while playing
 
-## Setting Up The Youtube Viewer
+## Setting Up the gotMojo Media Screen
+
 The Media Player is preconfigured.  You can change some of the options via script configuration.
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/YoutubeViewerConfig2.png)
@@ -47,6 +48,8 @@ When uploading videos some people set their permissions to not allow people to e
 
 In order to play this type of video in the gotMojo Media Player there is a special command:
 * **/forcevideo YoutubeVideoURL** - will play this type of video from the Youtube Site in a non full screen mode.
+
+## Using the Control Panel on the Media Player
 
 The Controls on the Bottom of the panel can be used instead of chat commmands:
 
