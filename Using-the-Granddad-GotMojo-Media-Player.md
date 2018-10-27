@@ -48,7 +48,7 @@ In order to play this type of video in the gotMojo Media Player there is a speci
 
 The Controls on the Bottom of the panel can be used instead of chat commmands:
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/videounavailable.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/mediaplayer.png)
 
 Here is a Youtube Video showing all the features:
 * https://www.youtube.com/watch?v=B2qQoMjWpWo
