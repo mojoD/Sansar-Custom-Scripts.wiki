@@ -1,26 +1,15 @@
-## The /jam command
+## Playing an Instrument
 
-The primary way that you communicate with the Stand Alone Instrument Scripts is through the Sansar Chat Window.  There is only one command to learn and that is the "/jam" command.  The **/jam** command controls the instrument/samples being used, the mapping of PC keyboard to musical notes, the volume and the panning of the instrument being played.  
-
-### Basic Relationship of Scripts in the Trigger Volume
-
-When you set up a Stand Alone Musical Instrument you must put at least two scripts in the Trigger Volume.  The first script you put in the Trigger Volume is the Sample Pack Script for the Instrument.  For example, PianoSamplePack1.cs.  
-
-The sample pack is configured by identifying the samples/audio files to use.  For example for the piano, you load nine samples.  
-
-![](https://github.com/mojoD/Sansar/blob/master/images/PianoSamplePack1.png)
-
-The sample pack program then maps these samples to notes on the scale, by mapping each logical music note to a sample and a pitch offset.  For example, the C3 note (the third C on a normal 88 key piano) would be mapped to the BrightPianoC3 audio file with a pitch offset of 0, a D3 would be mapped to the BrightPianoC3 audio file with a pitch offset of 2, etc.
-
-The second script in the Trigger Volume is the Stand Alone Musical Instrument, like StandAlonePiano.cs which requires no configuration.  It is hard coded to at least one Sample Pack Script.  For example the StandAlonePiano is hard coded to expect the PianoSamplePack1 Sample Pack.  This means that if both scripts are not in the Trigger Volume, it will not work.
+To play an instrument, walk up to the instrument and bump it.  This starts the scripts.  You can play all the instruments in one of three ways:
+* The first is to use the PC keyboard.  Notes have been mapped to the top number row and the keypad for 20 notes you can play.  In addition you can hold down the shift key and play these 20 notes for a total of 40 notes.  
+* The second way is in desktop mode to hover the mouse over the instrument and click.  It will play different notes based on which part of the musical instrument you click.  If you click on the lower keys of a piano it will play lower notes or if you play on the higher notes of the piano it will play the higher notes.
+* The third way is in VR.  You hover over the musical instrument and click the trigger to interact with the instrument.
 
 ###  Changing the Instrument
 
-In many cases, the Stand Alone Instrument was intended to have more than one set of sounds associated with them.  For example, the StandAloneOrgan.cs script, was intended to have a Rock Organ, Church Organ and Percussive/Jazz Organ available to it.  Therefore you would have 3 Sample Pack scripts and the Stand Alone Instrument Script in the Trigger Volume.  Initially the StandAloneOrgan script is set to play the Rock (B3) Organ.  But, you can change the instrument to play either Church Organ or the Percussive Organ using the /jam commmand in the chat window.
-
-The syntax for changing the instrument is **/inst(jazzorgan)** to change from the Rock Organ to the Percussive/Jazz Organ.  To change it back to the Rock Organ it is **/inst(b3)**.  The sample packs that are intended for the stand alone instrument are written to the chat window when you first enter the trigger volume.
-
-![](https://github.com/mojoD/Sansar/blob/master/images/chatmessage.png)
+If an instrument has more than one "voice or patch" you can change the instrument in one of two ways:
+* The first is to click on the menu attached to the instrument that has the names of the voices/patches you can change to.  Click on the one you want to select it and change how the instrument sounds.
+* The second is to use the chat window with the /inst command.  The syntax for changing the instrument is **/inst(jazzorgan)** to change from the Rock Organ to the Percussive/Jazz Organ.  To change it back to the Rock Organ it is **/inst(b3)**.  
 
 ### Changing PC Keyboard to Music Notes/Scales/Chords
 
@@ -30,21 +19,7 @@ The second part of the scale option is the scale to use.  There are dozens of sc
 
 An example of setting up to play along with a blues tune would be selecting the major_pentatonic scale.
 
-**/jam inst(jazzorgan) scale(c3, major_pentatonic)**
+**/scale(c3, major_pentatonic)**
 
 The last option to set when changing the instrument is the octaves option.  It is defaulted to 1 octave.  The octaves option tells the stand alone instruments how many times to repeat the scale to higher sounding notes.  For example, the major pentatonic scale only maps the five notes per ocatve to the PC keyboard.  This means that you would only hear a note play if you pressed the 1 through 5 pc keys on the upper row.  If you pressed the 6 key there is no sound.  If you set octaves to 2 and you pressed the 6 key on the pc keyboard you would hear the same note as the 1 key except it would be an octave higher.  
-
-An example of full, properly configured jam command therefore would be:
-
-**/jam inst(jazzorgan) scale(c3, major_pentatonic) octaves(3)**
-
-### Volume and Pan Commands 
-
-**vol()** - change in relative volume in decibel of the sample playing.  For example, vol(1) would change the volume higher by 1 decibel.
-
-**pan** - change the relative direction of the instrument.  The values are from -10 to 10.  For example, pan(-10) would move the sound to the far left of the instrument.
-
-An example of the /jam command with volume and pan commands.
-
-**/jam inst(jazzorgan) scale(c3, major_pentatonic) octaves(3) vol(3) pan(-3)**
 
