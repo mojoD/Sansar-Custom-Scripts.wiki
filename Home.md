@@ -7,9 +7,7 @@ Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers
 * **Beat Blocks**
   * [Playing Beat Blocks](https://github.com/mojoD/Sansar/wiki/Playing-Beat-Blocks)
 * **Stand Alone Musical Instruments**
-  * [Setting up Stand Alone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Setting-up-Stand-Alone-Musical-Instruments-in-Sansar)
   * [Playing StandAlone Musical Instruments in Sansar](https://github.com/mojoD/Sansar/wiki/Playing-StandAlone-Musical-Instruments-in-Sansar)
-  * [Video Tutorial on Setting Up Stand Alone Instruments](https://www.youtube.com/watch?v=jdK4JngSC0c&t=410s)
 
 * **Boombox**
   * [Setting Up and Playing the Boombox](https://github.com/mojoD/Sansar/wiki/Setting-up-and-Playing-the-Boombox)
