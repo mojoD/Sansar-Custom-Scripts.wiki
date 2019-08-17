@@ -52,7 +52,20 @@ You would also want to swap out the png file with the graphic for this screen an
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Materials3.png)
 
+## Configuring DJ Controls
 
+The DJ Controls are arranged by columns.  Basically each one of the buttons send a simple message when you click them and you have some other component listening for these messages and they change their behavior once they get a message from the DJ Controller.  The messages that are sent are generic.  They currently are:
+
+Column 1 - Stream Controls:  Station1, Station2, Station3, Station4, Station5
+Column 2 - Light Motion: Motion1, Motion2, Motion3, Motion4, Motion5
+Column 3 - Spot Light Color/Effect: Lights1, Lights2, Lights3, Lights4, Lights5
+Column 4 - Laser Light: Lights6, Lights7, Lights8, Lights9, Lights10
+Column 5 - Effects:  Effects1, Effects2, Effects3, Effects4, Effects5
+Column 6 - TBD: Media1, Media2, Media3, Media4, Media5
+Column 7 - TBD: Dance1, Dance2, Dance3, Dance4, Dance5
+Column 8 - Dance Floor:  Special1, Special2, Special3, Special4, Special5
+
+As an example, controlling the DJ lights Motion for Spinning the DJ light you currently press the Button Spin which is in the second column and second row.  This sends the simple message Motion2 for any scripts listening for it.
 
 
 **Initial Volume** - the initial volume of the audio source.
