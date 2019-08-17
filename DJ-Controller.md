@@ -67,5 +67,14 @@ Column 8 - Dance Floor:  Special1, Special2, Special3, Special4, Special5
 
 As an example, controlling the DJ lights Motion for Spinning the DJ light you currently press the Button Spin which is in the second column and second row.  This sends the simple message Motion2 for any scripts listening for it.
 
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/spin.png)
+
+The DJ Light is listening for a number of Motion messages and uses them to control how the light moves.
+
+An example for controlling the audio stream is it sends the "Station" simple messages like Station1.  The stream is configured using the gotMojoAudioStationSwitcher script which is listening for Station messages from Simple Scripts.  The following is the configuration for it.  When it hears the Station1 simple message it switches the stream to http://85.186.254.202:61860 shoutcast stream.  The key words Media and None can be used instead of urls to streams.  The Media switches the audio to the current media stream audio and the one turns off the volume of the audio stream.  This script is usually dropped in audio emitters.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/StreamConfig.png)
+  
+
 
 **Initial Volume** - the initial volume of the audio source.
