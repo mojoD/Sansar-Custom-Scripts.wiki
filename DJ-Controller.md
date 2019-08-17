@@ -32,17 +32,26 @@ The next column set aside for planned effects again which haven't been implement
 
 The structure of the DJ Control Panel when you look at it in edit is:
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/DJControlllerStructure.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/DJControllerStructure.png)
 
-It is a Collection type object.  The components that start with a "." are all sound pages.  They all operate the same basic way.  For example, you could configure the Drops page to use your DJ drops instead of BlueMojo's which come loaded by default.  The Drops Configuration looks like:
+It is a Collection type object.  The components that start with a "." are all sound pages.  They all operate the same basic way.  For example, you could configure the Drops page to use your DJ drops instead of BlueMojo's which come loaded by default.  
+
+## Configuring Sounds (Drums, Synths, Ambient, Effects1, Effects2, Drops)
+
+The Drops Configuration looks like:
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/soundsconfig.png)
 
-To change the drop you change the Sample Name and Sound Resource for the button you want to change.  The buttons are arranged by row and column of the screen.  For example, R1 Sample Names and R1 Sound Resources are for the 8 buttons of the first row.  R2 Samples Names and R2 Sound Resources are for the second row, etc.  For example, S1 Sound Resources #3 is for the fourth button on the first row and if you press it, it will play the Bluemojoandriod2 audio file.  You could change this to your own Drop by first adding an audio file with the drop you want to play like GreatDJ.wav.  Then you would change the S1 Sound Resources #3 entry to GreatDJ.  This will change the sound to play when DJing.  You would also want to swap out the png file with the graphic for this screen and change the png to one that had GreatDJ instead of BlueMojo2.  You do this by selecting the .Drops Grid component, right clicking on the materials and swapping out the current texture in both the Albedo and Emssive Maps to your new texture.  You can get the textures that ship with DJ controller that you can use as the basis of your new png file you are creating at XXXXXXX.
+To change the drop you change the Sample Name and Sound Resource for the button you want to change.  The buttons are arranged by row and column of the screen.  For example, R1 Sample Names and R1 Sound Resources are for the 8 buttons of the first row.  R2 Samples Names and R2 Sound Resources are for the second row, etc.  For example, S1 Sound Resources #3 is for the fourth button on the first row and if you press it, it will play the Bluemojoandriod2 audio file.  You could change this to your own Drop by first adding an audio file with the drop you want to play like GreatDJ.wav.  Then you would change the S1 Sound Resources #3 entry to GreatDJ.  This will change the sound to play when DJing.  
 
+You would also want to swap out the png file with the graphic for this screen and change the png to one that had GreatDJ instead of BlueMojo2.  You do this by selecting the .Drops Grid component, right clicking on the materials and swapping out the current texture in both the Albedo and Emssive Maps to your new texture.  You can get the textures that ship with DJ controller that you can use as the basis of your new png file you are creating at XXXXXXX.
 
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Materials1.png)
 
-## Configuring Sounds (Drums, Synths, Ambient, Effects1, Effects2, Drops)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Materials2.png)
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Materials3.png)
+
 
 
 
