@@ -47,3 +47,10 @@ You set up the Custom Message Board to have you own unique keywords that it will
 
 **Note** - also shown is another script called TriggerMultipleChatCommands that you can get from the gotMojo Sansar Store for free.  It enables that chat commands sent with the slash "/" command are turned into simple script messages with the same name.  In this example, Song1 through Song Song9 have been set up because the configured Message Event that the Message Board Script is listening for is Song1 through Song9.  You can send these simple messages many other ways that you can set up, but, for convenience it comes preconfigured to listen for chat commands using the TriggerMultipleChatCommands script. 
  
+## Letters
+
+Each Letter on the Message board is configured too listen to specific row and column numbers.  For a given phrase, a message is sent for each letter that has the row, column and letter to display.  Therefore, the letter script has to be configured to identify what line and column it has in the message board. 
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/MessageBoard2.png)
+
+In this example, this is the first letter on the first row of the scoreboard.  It is configured to listen to "Line1" and Letter Position "0".  The letter position is a zero based array so it will be one less than the column number.  So, as another example, the second row, fifth letter would be configured for Letter Event - "Line2" and Letter Position - "4" (i.e. 1 less than 5).   
