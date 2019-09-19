@@ -9,6 +9,6 @@ The Message Boards are associated with the Letter Scripts and allows people to p
 
 Message Boards come in all sizes.  You can make use of them in scoreboards, game shows, big message boards and small shout out DJ boards.  A number of preconfigured 
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/MessageBoard0.PNG)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/images/MessageBoard0.PNG)
 
 To define a message boards you have first set it up using the Letters3 animated meshes that you can get off the store.   
