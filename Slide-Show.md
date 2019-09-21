@@ -19,43 +19,7 @@ Videos:
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide1.PNG)
 
-### Loading Materials
 
-You change the slides you want to show by changing the textures once the Slide Show Player has been placed in a scene.
-
-* **Step1** - After placing the Slide Show Player in the Scene, right click the Slide Show Player in the scene objects.  Select the Materials option on the selection menu.  This will bring up the Materials Settings.
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide2.PNG)
-
-* **Step2** - choose the slide texture you want to change.  Scroll down on the drop down selection menu and choose "Custom Texture File" and hit enter. 
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide3.PNG)
-
-* **Step3** - Change the Albedo Map by selecting browse button.  This will bring up a Windows File Select Dialog for Textures to upload from your PC.
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide4.PNG)
-
-* **Step4** - Select the Texture file you want to load into the Slide you are working on.  For best results, your texture should be a PNG file, with dimensions that are divisible by 4.  Also, the screen is a 4:3 ratio.  So, your width should 1/3 bigger than your height.  Typical 4:3 settings are 640 X 480, 1280 X 960, etc.
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide5.PNG)
-
-* **Step5** - After you have chosen your file it will be added to the Materials Settings.  You can change any of the other maps at this time as well.  Choose Save Settings to add Texture.
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide6.PNG)
-
-* **Step6** - After you have Saved the Material Settings the Import Textures Screen will be shown showing any errors with the upload or verifying it loaded correctly.
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide7.PNG)
-
-### Configure Simple Collision Script in Trigger Volume
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide8.PNG)
-
-A Simple Collision Script is placed in a Trigger Volume.  When a person enters the Trigger Volume this script will execute.  You choose the Messages to send when the person enters the Trigger Volume and when they leave it.
-
-* **On Agent Collide =>** - Enter the message/event that will be sent when a person enters the Trigger Volume and triggers the Collision Script.  In this example, SlideShowOn is the message sent.
-
-* **On Agent Exit =>** - Enter the message/event that will be sent when a person leaves the Trigger Volume.  In this example, SlideShowOff is the message sent.
 
 ### Configure Timed Slide Show Script in Slide Show Player
 
@@ -86,3 +50,31 @@ A common use of a Timed Slide Show is to have it Synchronized with Audio (either
 * **Sound** - the audio file that has previously been loaded into your inventory.  You choose it from a drop down list.
 
 There are many other settings that can be chosen, but, the default settings are fine to build a simple Karaoke type player.
+
+### Changing Slides using Materials
+
+You change the slides you want to show by changing the textures once the Slide Show Player has been placed in a scene.
+
+* **Step1** - After placing the Slide Show Player in the Scene, right click the Slide Show Player in the scene objects.  Select the Materials option on the selection menu.  This will bring up the Materials Settings.
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide2.PNG)
+
+* **Step2** - choose the slide texture you want to change.  Scroll down on the drop down selection menu and choose "Custom Texture File" and hit enter. 
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide3.PNG)
+
+* **Step3** - Change the Albedo Map by selecting browse button.  This will bring up a Windows File Select Dialog for Textures to upload from your PC.
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide4.PNG)
+
+* **Step4** - Select the Texture file you want to load into the Slide you are working on.  For best results, your texture should be a PNG file, with dimensions that are divisible by 4.  Also, the screen is a 4:3 ratio.  So, your width should 1/3 bigger than your height.  Typical 4:3 settings are 640 X 480, 1280 X 960, etc.
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide5.PNG)
+
+* **Step5** - After you have chosen your file it will be added to the Materials Settings.  You can change any of the other maps at this time as well.  Choose Save Settings to add Texture.
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide6.PNG)
+
+* **Step6** - After you have Saved the Material Settings the Import Textures Screen will be shown showing any errors with the upload or verifying it loaded correctly.
+
+![](https://github.com/mojoD/Sansar/blob/master/images/Slide7.PNG)
