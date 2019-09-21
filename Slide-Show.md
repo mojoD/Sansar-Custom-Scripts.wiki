@@ -19,37 +19,21 @@ Videos:
 
 ![](https://github.com/mojoD/Sansar/blob/master/images/Slide1.PNG)
 
-
-
 ### Configure Timed Slide Show Script in Slide Show Player
 
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide9.PNG)
+![](https://github.com/mojoD/Sansar/blob/master/images/SlideShow1.png)
 
-This script starts when it receives the Play Event and stops when it receives the Stop Event.  It will listen for these events and when it sees them (i.e. a person steps into the Trigger Volume sending the SlideShowOn event) it will start or stop the script.  It will play the Slides (which you saw how to put textures on) based on a slide number and a timer which is the delay before the next slide will be shown.
+This script starts when it receives the Play Event and stops when it receives the Stop Event.  The remote control button "Start Show" starts the slide show and the remote control button "Stop Show" will stop the show.  It will play the Slides (which you can put textures on) based on a slide number and a timer which is the delay before the next slide will be shown.  You can also use the chat commands /SlideOn or /SlideOff to control the slide show playing.  
 
 * **Play Event** - event being listened for that starts playing the slide show.
 
 * **Stop Event** - event being listened for that stops playing the slide show.  When the slide show is stopped it shows the first slide on the Slide Show Player Screen.
 
-* **Slides To Play** - a comma delimited string with no spaces that contains the slides to play in order when the slide show plays.  Slide numbers can be in any order and repeated if necessary.  Only 1 through 20 can be entered as there are only 20 slides in the Slide Show Player.
+* **Slides To Play** - a comma delimited string with no spaces that contains the slides to play in order when the slide show plays.  Slide numbers can be in any order and repeated if necessary.  Only 1 through 30 can be entered as there are only 30 slides in the Slide Show Player.
 
 * **Slide Timing** - a comma delimited string with no spaces that is the delay after each slide in whole seconds before the next slide will be shown.  In this example, Slide 1 is shown for a delay of 11 seconds, then Slide 2 is shown for a delay of 20 seconds, etc.  The seconds are whole integers (no decimals).
 
 * **Loop** - identifies if you want the slide show to loop after it has finished playing all the slides in the Slides To Play with the corresponding time delays in Slide Timing.
-
-### Configure Simple Sound in Slide Show Player
-
-![](https://github.com/mojoD/Sansar/blob/master/images/Slide10.PNG)
-
-A common use of a Timed Slide Show is to have it Synchronized with Audio (either a narrative or music).  To do this, you can use the Simple Sound Script which is also placed in the Slide Show Player object.
-
- * **-> Play Sound** - is the message that the script is listening for to start the audio.  To sync with the Timed Slide Show Script it will listen for the same message from the Trigger Volume (i.e. SlideShowOn).
-
-* **-> Stop Sound** - is the message that the script is listening for to stop the audio playing.  To sync with the Timed Slide Show Script it will listen for the same message from the Trigger Volume (i.e. SlideShowOff).
-
-* **Sound** - the audio file that has previously been loaded into your inventory.  You choose it from a drop down list.
-
-There are many other settings that can be chosen, but, the default settings are fine to build a simple Karaoke type player.
 
 ### Changing Slides using Materials
 
