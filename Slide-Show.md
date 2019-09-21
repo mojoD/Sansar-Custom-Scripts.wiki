@@ -2,6 +2,8 @@ The Slide Show can be used to play a slide show manually using the remote contro
 
 The Slide Show has two components the actual Slide Show Mesh and the Remote Control.  When using the remote control the top Play Show and Stop Show buttons are used for Automated Slide Shows and the Next Slide and Previous Slide Buttons are used for the Manual control of the Slide Show. 
 
+![](https://github.com/mojoD/Sansar/blob/master/images/SlideShow2.png)
+
 ## Manual Slide Show
 
 In the Manual Slide Show Mode you use the Next Slide Button on the remote to display the next slide on the Slide Show Screen.  You use the Previous Button on the remote to display the previously displayed slide.  You can also change the slides from chat using /NextSlide and /PrevSlide commands.  You can change the commands to respond to different words than "NextSlide" and "PrevSlide" by changing the Next Slide Event and the Previous Slide Event.  You can go to a specific slide using the Chat Command /GoToX with the X being a number like /GoTo4 to go to slide 4.  You can change the event name using the Go To Slide Event parameter.  There are 30 slides available in the Slide Show.
