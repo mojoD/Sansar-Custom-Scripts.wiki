@@ -6,6 +6,8 @@ In the Manual Slide Show Mode you use the Next Slide Button on the remote to dis
 
 ## Automated Slide Show
 
+![](https://github.com/mojoD/Sansar/blob/master/images/SlideShow1.png)
+
 Videos:
 
 * [Video of Karaoke using Timed Slide Show Script](https://www.youtube.com/watch?v=F7UjviTiLGU&t=25s)
