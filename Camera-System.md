@@ -11,11 +11,13 @@ This Camera System is controlled via Simple Message formatted events.  These eve
 
 ## Scripted Camera Movement Mode
 
-In this mode you configure a Camera Movement using a Camera Control String.     
+In this mode you configure a Camera Movement using a Camera Control String.  These strings are stored in two lists that you can configure (Camera Movement1 & Camera Movement2).     
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/OpeningScreen.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera1.png)
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/OpeningScreen.png)
+Each List can have up to 20 strings stored in it.  Here is an example of 15 camera movement control strings.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera6.png)
 
 ### Configuring Scripted Camera Movement Strings
 
