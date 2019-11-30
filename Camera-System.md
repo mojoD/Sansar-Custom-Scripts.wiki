@@ -16,3 +16,7 @@ In this mode you configure a Camera Movement using a Camera Control String.
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/OpeningScreen.png)
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/OpeningScreen.png)
+
+### Configuring Scripted Camera Movement Strings
+
+**Cut1,dummy,2,Dolly,Global,-7,-5,1.8,0,0,-90,0,0**
