@@ -12,3 +12,7 @@ This Camera System is controlled via Simple Message formatted events.  These eve
 ## Scripted Camera Movement Mode
 
 In this mode you configure a Camera Movement using a Camera Control String.     
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/OpeningScreen.png)
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/OpeningScreen.png)
