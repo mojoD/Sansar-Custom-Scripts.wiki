@@ -89,3 +89,17 @@ The best way to learn the basic camera control that you can set up is to look at
 
 **LongLookAtHost,HostZoom1,2,LookAt,Host,0,10,2,0,0,-160,0,0**
 **HostZoom1,dummy,2,LookAt,Host,0,0.3,1.68,0,0,-180,5,0** - This is an example of using two camera angles to start out at a position 10 meters in front of the Host looking at them, waiting 2 seconds and then sending the HostZoom1 event which will  trigger the HostZoom1 Camera Movement that will Zoom In over a 5 second duration to a Close Up on the Host. 
+
+###Using the Camera System
+
+The Camera System uses the Trigger Multiple Chat Commands Script that allows you to send chat commands with the name of the Camera Movement Events to control the Camera.  An example session would be.  Type /CameraOn in the chat window.  The Camera will then move to the default position of the Camera in the Scene.  Type /HostZoom1 to execute the Camera Movement that will zoom in on the host.  If you add new Camera Movements or change the name of any of the camera movements you must add that string (Camera Event Name) to the list of Chat Commands in the Trigger Multiple Chat Commands.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera8.png)
+
+The Camera System also by default assigns Keys on your PC Keyboard when using the Camera Angles Movement Control Strings.  It goes through the Camera Angles and then assigns the keys sequentially.  The top row of keys will be assigned to the first 10 positions.  Then the Keypad will be assigned to the next 10 positions. 
+
+###Summary
+
+This camera system can be used for hosting shows, doing machinima movies, and setting up easy to stream Sansar events.  
+Having predefind 
+The use of the Free Camera Mode of this Camera System is often better than using the Avatar controlled POV camera that is initiated using the F4 key when in the default camera mode because the names of the avatar will not display and the movement is smoother. 
