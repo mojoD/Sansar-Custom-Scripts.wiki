@@ -31,4 +31,38 @@ The parameters are:
 * **Done Event Delay:** The camera will finish it's movement and then will use this parameter to insert a delay between camera movements.  In the above example, it will execute the camera movement and then wait 2 seconds and fire the "dummy" simple message event.
 * **Camera Type:** This identifies the type of camera.  Basically, there can be a Dolly, LookAt or Orbit Camera Type.  The Dolly Camera is a camera that moves to a specific position and rotation over time.  The LookAt Camera is a camera that moves to a specific position but always points at the Camera Target (usually a "Host" or "Guest" as defined by the next parameter.  The Orbit Camera orbits a position at a specified radius as defined with other parameters.  
 * **Target Type:** The Target Type defines whether the next parameters which define the Camera Position are Global or Local to a given person.  The valid values are Global, Host or Guest.  Global means that the following position and rotation parameters are global positions within the scene.  They will always move and rotate in the same way in the scene.  Host and Guest Target Types are local to the person that is the host and guest.  The term host and guest are used based on the idea of having a talk show that you have camera angles for.  The Host is the person that is sending the commands.  Later you will find out how you can send commands using chat or PC keyboard keys.  The Guest is identified by name in a couple of ways.  You can define the Guest by configuring the Guest Name during configuration.  You can change the Guest Name also dynamically while in the scene by the host sending the /Focus AvatarName chat command.  For example, /Focus GranddadGotMojo will find the position of the avatar GranddadGotMojo and then position and rotate the camera relative to this avatar position.  
-* ** 
+* **Position X:** The X Position in meters of the Camera either globally in the scene or local to an avatar depending on the Target Type. 
+* **Position Y:** The Y Position in meters of the Camera either globally in the scene or local to an avatar depending on the Target Type. 
+* **Position Z:** The Z Position in meters of the Camera either globally in the scene or local to an avatar depending on the Target Type. 
+* **Rotation X:** - The X Rotation Angle of the Camera either globally in the scene or local to an avatar depending on the Target Type. (Tilts Camera Up or Down)
+* **Rotation Y:** - The Y Rotation Angle of the Camera either globally in the scene or local to an avatar depending on the Target Type. (Tilts Camera Side to Side or Dutch Angle)
+* **Rotation Z:** - The Z Rotation Angle of the Camera either globally in the scene or local to an avatar depending on the Target Type. (What you will normally use)
+* **Time Duration:** How long it will take in seconds to do the camera movement.  For example, if you are moving the camera from one position to another it will smoothly transition the camera from the first position and rotation to the second position and rotation over this time duration.  This is called dollying the camera.  If this time duration is set to 0 it moves to the second position and rotation instantaneously.  This is usually called a cut camera.
+* **Orbit Radius:** This parameter is only used by the orbit Camera Type.  It defines in meters how far away from the Target that the camera will orbit around it.
+
+### Other Settings
+
+The **CameraOn** and **CameraOff** parameters are then names of the simple message format events that are used to switch from the avatar control of the camera to the script control of the Camera.  When the simple message CameraOn is received it will switch to the Script controlling the scene camera.  When it is set to CameraOff it will return control for the camera back to the default mode where the avatar controls the camera.  
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera2.png)
+
+The **Kill Camera Movement** parameter is the name of the simple message format event that is used to kill the current camera movement.  This is primarily used in the case when you might have one camera movement sending a done event that will start a second camera movement that when finishes calls the first camera movement by calling the first event using it's done event.  In this case the camera will basically ping pong between the two camera movements and the Kill Camera Movement Event must be sent so that it doesn't keep doing this indefinitely.  
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera3.png)
+
+The **Guest Name** parameter allows you to configure the name of a default guest at configuration/build time that will be used when the Camera System sees a Guest Target Type Camera Angle.  This can also be done dynamically sending a Guest Event Simple Message via Chat.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera4.png)
+
+The **Free Camera Event** starts up the Free Camera Mode when this script sees a Simple Message Format of this name sent.  The Free Camera Mode is unlike the configured camera angles in the Camera Movement lists.  It allows the "Host" to take control of the scripted camera much like you do when you use F4 in the default Avatar Camera.  When you are in Free Camera Mode you use the PC Keypad on the right on hand of the keyboard to control moving the scripted camera.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera5.png)
+
+The following PC keypad keys control the movement of the camera.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera7.png)
+
+### Examples
+
+The best way to learn the basic camera control that you can set up is to look at a few examples that come preconfigured when you get it into your inventory.
+
