@@ -66,3 +66,14 @@ The following PC keypad keys control the movement of the camera.
 
 The best way to learn the basic camera control that you can set up is to look at a few examples that come preconfigured when you get it into your inventory.
 
+**Cut1,dummy,2,Dolly,Global,-7,-5,1.8,0,0,-90,0,0** - this is a classic cut camera.  It is called when it hears the Simple Event "Cut1".  It is a Global Camera that will take the Camera from it's current position and put is at the XYZ coordinates <-7,-5,1.8> in the world.  It will rotate it -90 degrees on it's Z axis.  It will do the camera movement in 0 seconds meaning it will look instantaneous and hence why it was called a cut camera.  After it finishes moving it, it send a dummy event after waiting 2 seconds.  By convention it makes sense to use the keyword dummy if you basically don't want a second camera movement triggered.
+
+**Dolly1,dummy,2,Dolly,Global,-7,-5,1.8,0,0,-90,5,0** - a Dolly Camera.  This camera movement is exactly the same as the previous one except that the camera movement take 5 seconds to move and rotate.  Therefore, it goes to the same exact position and rotation as the first camera in the global coordinates but it takes 5 seconds for the move because the time duration has been set to 5 instead of 0.  This type of movement is the classic dolly movement.
+
+**Orbit1,dummy,2,Orbit,Global,-7,-5,1.8,0,0,0,1,5** - an Orbit Camera.  This camera movement will do 360 orbit of a the global coordinates <-7,-5,1.8>.  The Rotation is set to <0,0,0> which will face the camera to the center/focus position as it orbits.  A Rotation of <0,0,180> would orbit the circle focus but point the camera away from it.  A Rotation of <0,0,90> would have the camera orbit with the camera always point in the direction of the circumference.  
+
+**Tilt,Dutch,1,Dolly,Global,-1.54,-2.767,0.09,15,0,0.01,0,0** - a tilted camera.  This camera will go to global coordinates <-1.54,-2.767,0.09> and then tilt upward 15 degrees using the Rotation <15,0,0>.  It then waits 1 second and sends the simple message "Dutch".  This is how you tilt the camera up or down.
+
+**Dutch,dummy,0,Dolly,Global,-1.54,-2.767,0.09,0,30,0,0,0** - this is a camera that is tilted from side to side.  It uses the Rotation on the Y axis of <0,30,0. to tilt the camera angle 30 degrees on it's side.
+
+
