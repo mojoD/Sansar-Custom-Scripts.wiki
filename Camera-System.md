@@ -76,4 +76,16 @@ The best way to learn the basic camera control that you can set up is to look at
 
 **Dutch,dummy,0,Dolly,Global,-1.54,-2.767,0.09,0,30,0,0,0** - this is a camera that is tilted from side to side.  It uses the Rotation on the Y axis of <0,30,0. to tilt the camera angle 30 degrees on it's side.
 
+**Pan1,dummy,2,Dolly,Global,0,0,0,0,0,-90,5,0** - this just pans the camera 90 degrees over 5 seconds without changing position.
 
+**Dolly2,Dolly3,2,Dolly,Global,-7,-5,1.8,0,0,0,5,0** 
+**Dolly3,Dolly2,2,Dolly,Global,5,5,1.8,0,0,0,5,0** - this shows the technique of using two camera angles to ping pong a camera from one position and then back to the other and then keep repeating it.  Dolly2 moves it one spot and then calls Dolly3 which moves it to another spot.  Dolly3 then calls Dolly2 to move it back in a loop.  If you are controlling this camera script you break the loop by sending the simple message Kill Camera Movement command which in this case is "KillCamera".
+
+**HostOTS1,dummy,2,Dolly,Host,-0.5,-1,1.8,0,0,0.001,0,0** - this is an example of a Target Camera for the Host instead of a Global Camera like the previous examples.  When hearing the HostOTS1 simple message event this camera movement will find the Host by finding the avatar of the person/agent controlling the camera (i.e. sending the commands).  Since this is a Dolly Camera it will then get the relative position and rotation local to the host avatar and set the camera there.  In this case the relative local position of <-0.5,-1,1.8> puts the camera behind and over the shoulder (OTS) of the host pointing in the direction the avatar is facing.
+
+**GuestOTS1,dummy,2,Dolly,Host,-0.5,-1,1.8,0,0,0.001,0,0** - works just like the HostOTS1 camera, but, finds the currently defined Guest avatar before calculating the relative position and rotation of the camera.  The Guest avatar name can be configured at build time or during run time using the /Guest GuestName chat command.
+
+**HostCU1,dummy,2,LookAt,Host,0.0,0.3,1.71,0,0,-180,0,0** - this shows the use of the LookAt Camera Type.  It is a Host Target Type, so if finds the Host and then positions the camera 0.3 meters in front of the host's face <0.0,0.3,1.71> looking at the host <0,0,-180>.  Using the LookAt Camera Type and a Z Rotation it will always look at the Host regardless of where the Camera is positioned.  If you positioned the Camera at an X & Y position behind the host you would still use the Z rotation of -180 to look at the host from behind.  If you set the Z Rotation of 0 degrees it would look directly away from the Host instead of at them.  
+
+**LongLookAtHost,HostZoom1,2,LookAt,Host,0,10,2,0,0,-160,0,0**
+**HostZoom1,dummy,2,LookAt,Host,0,0.3,1.68,0,0,-180,5,0** - This is an example of using two camera angles to start out at a position 10 meters in front of the Host looking at them, waiting 2 seconds and then sending the HostZoom1 event which will  trigger the HostZoom1 Camera Movement that will Zoom In over a 5 second duration to a Close Up on the Host. 
