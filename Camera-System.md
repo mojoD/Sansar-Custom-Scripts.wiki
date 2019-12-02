@@ -2,8 +2,7 @@ This Camera System in Sansar was built based on the API features added in the No
 
 ## Videos:
 
-* [Video of Message Board Configured for DJ Events](https://www.youtube.com/watch?v=qiKcYsRQWD0)
-* [Video of Wheel of Fortune Prototype using Message Board](https://www.youtube.com/watch?v=SZa5iEsvsno)
+* [Video of Camera System Functionality](https://www.youtube.com/watch?v=r_pyTUOWco0)
 
 ## Camera System Functionality
 
