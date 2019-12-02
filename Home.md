@@ -1,5 +1,7 @@
 Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers how to set up and play the gotMojo stand alone musical instruments that were built for Sansar, as well as, how to use the gotMojo AlgoRaver for creating EDM music in Sansar.  The major sections of this Wiki are:
 
+* **Camera System**
+  * [Using the Camera System](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/DJ-Controller)
 * **DJ Controller**
   * [Using DJ Controller](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/DJ-Controller)
 * **Media Player**
