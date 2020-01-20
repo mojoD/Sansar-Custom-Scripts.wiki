@@ -43,23 +43,27 @@ The parameters are:
 
 The **CameraOn** and **CameraOff** parameters are then names of the simple message format events that are used to switch from the avatar control of the camera to the script control of the Camera.  When the simple message CameraOn is received it will switch to the Script controlling the scene camera.  When it is set to CameraOff it will return control for the camera back to the default mode where the avatar controls the camera.  
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera2.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/CameraActive.png)
 
 The **Kill Camera Movement** parameter is the name of the simple message format event that is used to kill the current camera movement.  This is primarily used in the case when you might have one camera movement sending a done event that will start a second camera movement that when finishes calls the first camera movement by calling the first event using it's done event.  In this case the camera will basically ping pong between the two camera movements and the Kill Camera Movement Event must be sent so that it doesn't keep doing this indefinitely.  
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera3.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/KillCamera.png)
 
 The **Guest Name** parameter allows you to configure the name of a default guest at configuration/build time that will be used when the Camera System sees a Guest Target Type Camera Angle.  This can also be done dynamically sending a Guest Event Simple Message via Chat.
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera4.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/GuestCamera.png)
 
 The **Free Camera Event** starts up the Free Camera Mode when this script sees a Simple Message Format of this name sent.  The Free Camera Mode is unlike the configured camera angles in the Camera Movement lists.  It allows the "Host" to take control of the scripted camera much like you do when you use F4 in the default Avatar Camera.  When you are in Free Camera Mode you use the PC Keypad on the right on hand of the keyboard to control moving the scripted camera.
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera5.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/FreeCamera.png)
+
+The **Auto Camera Mode** is used to randomly change camera angles in the Camera Movement variables.  The camera will move from angle to angle by varying the amount of time from one camera to another and selecting the camera angle randomly.  You put the camera angles you want to use at the beginning of the camera movement variables and then set the Auto Camera Positions variable to only use the X number of camera angles.  In this way you can have special camera movements not included in the auto camera.  For example in the example below there were 10 camera angles loaded in the camera movement variables.  The Auto Camera Position was set to 6 which means that when the Auto Camera is invoked using the Auto Camera Event "AutoCamera" it will randomly switch between the first 6 camera positions.  It will hold the camera angle a random number of seconds between 10 which is the minimum and 30 which was the Max Time at Position variable.  
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/FreeCamera.png)
 
 The following PC keypad keys control the movement of the camera.
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera7.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/AutoCamera.png)
 
 ## Examples
 
