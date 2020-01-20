@@ -59,11 +59,11 @@ The **Free Camera Event** starts up the Free Camera Mode when this script sees a
 
 The **Auto Camera Mode** is used to randomly change camera angles in the Camera Movement variables.  The camera will move from angle to angle by varying the amount of time from one camera to another and selecting the camera angle randomly.  You put the camera angles you want to use at the beginning of the camera movement variables and then set the Auto Camera Positions variable to only use the X number of camera angles.  In this way you can have special camera movements not included in the auto camera.  For example in the example below there were 10 camera angles loaded in the camera movement variables.  The Auto Camera Position was set to 6 which means that when the Auto Camera is invoked using the Auto Camera Event "AutoCamera" it will randomly switch between the first 6 camera positions.  It will hold the camera angle a random number of seconds between 10 which is the minimum and 30 which was the Max Time at Position variable.  
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/FreeCamera.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/AutoCamera.png)
 
 The following PC keypad keys control the movement of the camera.
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/AutoCamera.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera7.png)
 
 ## Examples
 
