@@ -10,10 +10,10 @@ This Dance Fog System is controlled via Simple Message formatted events.  These 
 
 ## Setting up the Fog
 
-You buy the fog in the store.  The fog was originally created by Tiki for Sansar.  These scripts were added to hide/unhide it and change it's appearance.  You set up the fog by placing it in the scene.  You may use multiple copies of the mesh depending on how much coverage you want for the fog.       
+You buy the fog in the store.  The fog was originally created by Tiki for Sansar.  These scripts were added to hide/unhide it and change it's appearance.  You set up the fog by placing it in the scene.  You may use multiple copies of the mesh depending on how much coverage you want for the fog.  The new initial fog object which contains 50 meshes must be set up to be scriptable and movable.         
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera1.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/BasicFogScript.png)
 
-Each List can have up to 20 strings stored in it.  Here is an example of 15 camera movement control strings.
+There is a hide/unhide script that will iterate through the 50 meshes and hide or unhide the meshes based on hearing an event that you define.  In this case, when this script hears the fogoff simple script event it hides the fog and when it hears the fogon simple script event in makes the fog visible.  You can also set the initial fog's visibility. 
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Camera6.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Hide and Unhide.png)
