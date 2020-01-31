@@ -32,10 +32,12 @@ The Fog's appearance can change in color and other material properties.  Link ma
 
 The Parameters of the Control Strings are:
 
-* **Change Appearance Event Name** - 
-* **Fog Brightness** - 
-* **Fog Emissive** -
-* **Fog Random Color** - 
+* **Change Appearance Event Name** - the event it listens to change the fog's appearance.
+* **Fog Brightness** - the brightness of the fog.  0.2 is the default value. 
+* **Fog Emissive** - change the emissive/glow of the fog.  This can be set to none which is normal as the current Sansar shaders don't support emissive billboard textures.
+* **Fog Random Color** - this can be set to a number of key words that effect how the appearance will change.  The following are the key words used"
+** change - use the following Red,Green,Blue and Alpha Parameters to set the color of the fog.
+** randomX:Y - with X being a number that represents.  
 * **Fog Red Color** -
 * **Fog Green Color** - 
 * **Fog Blue Color** -  
