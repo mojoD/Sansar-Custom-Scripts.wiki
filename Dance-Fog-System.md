@@ -2,7 +2,7 @@ This Dance Fog System in Sansar is for generating and changing fog effects at Da
 
 ## Videos:
 
-* [Video of Dance Fog System Functionality](https://https://www.youtube.com/watch?v=CPXUnLYVXVg)
+* [Video of Dance Fog System Functionality](https://www.youtube.com/watch?v=CPXUnLYVXVg)
 
 ## Dance Fog System Functionality
 
