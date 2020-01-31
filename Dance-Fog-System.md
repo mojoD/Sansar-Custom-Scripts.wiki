@@ -10,10 +10,24 @@ This Dance Fog System is controlled via Simple Message formatted events.  These 
 
 ## Setting up the Fog
 
-You buy the fog in the store.  The fog was originally created by Tiki for Sansar.  These scripts were added to hide/unhide it and change it's appearance.  You set up the fog by placing it in the scene.  You may use multiple copies of the mesh depending on how much coverage you want for the fog.  The new initial fog object which contains 50 meshes must be set up to be scriptable and movable.         
+You buy the fog in the store.  The fog was originally created by Tiki for Sansar.  These scripts were added to hide/unhide it and change it's appearance.  You set up the fog by placing it in the scene.  You may use multiple copies of the mesh depending on how much coverage you want for the fog.  In this example, two fog Collection Objects (WhiteThickFog and WhiteThinFog) are used.
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/FogInSceneObjects.png)
+
+Each of the fog Collection Objects contain 50 meshes.  The collection must be set to be Moveable From Script.  Also, each of the 50 Static Meshes must be set up to be scriptable and movable.         
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/ScriptableVisible.png)
+
+The first script is the basic fog script.  It controls the fog animation.  It has a smoke in and smoke out command that you assign to two events.  In this case, the smoke in command listens for the **fogon** event begins the animation of the fog which starts with it coming in from above and settling near the ground.  The smoke out command listens for the **fogoff ** event which animates the fog to drop through the floor to disappear.
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/BasicFogScript.png)
 
-There is a hide/unhide script that will iterate through the 50 meshes and hide or unhide the meshes based on hearing an event that you define.  In this case, when this script hears the fogoff simple script event it hides the fog and when it hears the fogon simple script event in makes the fog visible.  You can also set the initial fog's visibility. 
+There is a hide/unhide script that will iterate through the 50 meshes and hide or unhide the meshes based on hearing an event that you define.  In this case, when this script hears the **fogoff** simple script event it hides the fog and when it hears the **fogon** simple script event in makes the fog visible.  You can also set the initial fog's visibility. 
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/HideAndUnhide.png)
+
+The Fog's appearance can change in color and other material properties.  Link many of the gotMojo scripts it is controlled by a series of command strings that you configure at run time to do various things that will change the appearance.  The MultipMeshMaterialsAPI script adjust the color and appearance of each mesh contained in the Fog Object.  It has a set of Material Controls that are in a list.  There can be up to 20 control strings added to control the fog.  
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/ChangeAppearance.png)  
+
+
