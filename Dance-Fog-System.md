@@ -16,4 +16,4 @@ You buy the fog in the store.  The fog was originally created by Tiki for Sansar
 
 There is a hide/unhide script that will iterate through the 50 meshes and hide or unhide the meshes based on hearing an event that you define.  In this case, when this script hears the fogoff simple script event it hides the fog and when it hears the fogon simple script event in makes the fog visible.  You can also set the initial fog's visibility. 
 
-![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/Hide_and_Unhide.png)
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/HideAndUnhide.png)
