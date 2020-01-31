@@ -48,7 +48,7 @@ The Parameters of the Control Strings are:
 * **Material Duration** - this is the duration it takes for the color to change.  For example, if the fog was a red color and then a command was issued to change it to green and the Material Duration to turn it to green was 5, this means that it would change the shade from red to green over 5 seconds passing through every color in the color wheel between red and green. 
 * **Material Interpolation** - how the duration is accomplished over time.  The settings are easein, easeout, linear, smoothstep and step.  Smoothstep is the most common approach and is also the default.
  
-##Examples of Control Strings
+## Examples of Control Strings
 
 The following are some of the examples of how to set up the fog to change appearance of it:
 
@@ -56,11 +56,23 @@ The following are some of the examples of how to set up the fog to change appear
 
 **intensity,3.0,none,nochange,0,0,0,0,none,3.0,smoothstep** - this changes the intensity of the fog from the default 0.2 brightness to 3.0 with not changing the color of the fog when it sees a "intensity" simple script event that was triggered.
 
-** randomslow,0.2,none,random5:9,0.0,0.0,0.0,0.0,none,3.0,smoothstep** - this changes the fog to a random color, waits 9 seconds, changes the color again, waits 9 seconds, etc .... for 5 times/loops.  Each color change has a 3 second transition as it changes the color.  This command is executed when it sees a "randomslow" simple script event that was triggered.
+**randomslow,0.2,none,random5:9,0.0,0.0,0.0,0.0,none,3.0,smoothstep** - this changes the fog to a random color, waits 9 seconds, changes the color again, waits 9 seconds, etc .... for 5 times/loops.  Each color change has a 3 second transition as it changes the color.  This command is executed when it sees a "randomslow" simple script event that was triggered.
 
 **mixed,0.2,none,mixed,1.0,0.0,0.0,1.0,none,3.0,smoothstep** - this changes the color of each mesh in the fog (50 meshes) to a random color.  This means the fog instead of being a uniform color will have patches of fog that are all different colors when it sees a "mixed" simple script event that was triggered. 
 
-##Using Default Chat Window for Changing Fog
+## Using Default Chat Window for Changing Fog
 
+You can set up any of number of ways to trigger the fog changes with your own simple event triggers.  As a default, the **TriggerMultipleChatCommands** script is used.  Simple put all the commands used to hide/unhide the fog and the events to change the appearance in a comma delimited string like the following:
+
+![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/TriggerMultipleChatCommands.png)
+
+You then can control the fog scripts using chat commands that have the slash(/) character prefix.  For example:
+
+* **/fogon** in chat would cause the fog to become visible and start animating.  
+* **/fogoff** in chat would hide the fog.
+* **/redfog** in chat would turn the fog color to red.
+* **/mixed** in chat would change the colors using the mixed functionality.
+
+Remember if you add new control strings that you must put the command in this chat command string in order for it to work via the chat window.  This script is attached to the collection object which sits above the mesh objects (i.e. MixedWhiteFog) in this example.
 
 
