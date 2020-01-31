@@ -4,6 +4,8 @@ Welcome to the gotMojo Musical Instruments and AlgoRaver wiki.  This wiki covers
   * [Using the Camera System](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/Camera-System)
 * **DJ Controller**
   * [Using DJ Controller](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/DJ-Controller)
+* **Dance Fog System**
+  * [Using the Dance Fog System](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/Dance-Fog-System)
 * **Media Player**
   * [Using Media Player](https://github.com/mojoD/Sansar-Custom-Scripts/wiki/Using-the-gotMojo-Media-Player)
 * **Slide Show**
