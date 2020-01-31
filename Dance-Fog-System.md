@@ -30,4 +30,17 @@ The Fog's appearance can change in color and other material properties.  Link ma
 
 ![](https://github.com/mojoD/Sansar-Custom-Scripts/blob/master/images/ChangeAppearance.png)  
 
+The Parameters of the Control Strings are:
 
+* Change Appearance Event Name - 
+* Fog Brightness - 
+* Fog Emissive -
+* Fog Random Color - 
+* Fog Red Color
+* Fog Green Color
+* Fog Blue Color
+* Fog Alpha Color
+* Flipbook Frames
+* Material Duration
+* Material Interpolation
+ 
