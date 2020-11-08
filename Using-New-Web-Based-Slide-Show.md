@@ -1,0 +1,1 @@
+Store your images on the web:  You can use AWS.  Log into your AWS account.  Go to S3 (Storage) service.  Set up a folder and navigate to it for images.  Put the images in the folder.  Get the url for the folder.  Put the url in the configured script Slideshow settings.
